@@ -1,5 +1,9 @@
 # BioCancer AI Labs · Open research toolkit
 
+[![DOI v0.1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25795417.svg)](https://doi.org/10.5281/zenodo.25795417)
+
+**Citable software release v0.1.0:** [GitHub release](https://github.com/adnanelbakri/biocancer-ai-labs/releases/tag/v0.1.0) · [Version DOI 10.5281/zenodo.25795417](https://doi.org/10.5281/zenodo.25795417)
+
 **A collaborative research initiative to advance cancer interception.**
 **Synthetic datasets only · Research and educational software · No clinical use.**
 
