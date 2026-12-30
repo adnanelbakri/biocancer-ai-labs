@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this specific version."
+title: "BioCancer AI Labs: an open synthetic research toolkit for methods in cancer-interception research"
+type: software
+authors:
+  - family-names: "El Bakri"
+    given-names: "Adnan"
+    orcid: "https://orcid.org/0000-0002-7176-7351"
+version: 0.1.0
+date-released: "2026-12-30"
+repository-code: "https://github.com/adnanelbakri/biocancer-ai-labs"
+url: "https://www.biocancer.ai/"
+license: MIT
+abstract: "Open, reproducible synthetic demonstrations of direct standardization, sensitivity to mixture and target populations, Bayesian uncertainty, preset forecast evaluation, spatial permutation, population denominators, and domain shift in a cancer-interception research context. Educational software only; no patient data, live AI model, quantum hardware, clinical validation, or medical use."
+keywords:
+  - cancer interception
+  - synthetic data
+  - causal inference education
+  - reproducible research
+  - biomimetics
+  - research software
