@@ -8,6 +8,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-7176-7351"
 version: 0.1.0
 date-released: "2026-12-30"
+# Version-specific DOI. Before creating a new release, update version/date and remove this DOI until the new archive DOI has been registered.
+doi: "10.5281/zenodo.25795417"
 repository-code: "https://github.com/adnanelbakri/biocancer-ai-labs"
 url: "https://www.biocancer.ai/"
 license: MIT
