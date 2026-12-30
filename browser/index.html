@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BioCancer AI Labs · Reproducible V4 sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><p class="eyebrow">BIOCANCER AI LABS · OPEN RESEARCH</p><h1>Reproducible research sandbox</h1><p class="notice">Synthetic data only · educational research · not for clinical use</p><p>Local calculations reproduced from the public BioCancer.ai V4 site. No live LLM, server, patient data or quantum hardware.</p></header>
+<section class="panel" aria-label="Simulation controls">
+<div class="controls">
+<label>Report language<select id="locale"><option value="en">English</option><option value="fr">Français</option><option value="ar">العربية</option></select></label>
+<label>Research scenario<select id="case"></select></label>
+<label>High stratum in group A (%)<input type="range" min="10" max="90" value="80" step="10" id="mix"><output id="mix-value">80</output></label>
+<label>High stratum in target (%)<input type="range" min="0" max="100" step="10" value="50" id="target"><output id="target-value">50</output></label>
+</div>
+<div class="actions"><button id="run" disabled>Run synthetic example</button><button id="json" disabled>Download JSON</button><button id="pdf" disabled>Download 5-page PDF</button></div>
+<p role="status" id="status">Loading bundled scenario data…</p>
+</section>
+<section class="panel" aria-label="Current result" id="result" hidden><h2 id="case-title"></h2><p id="question"></p><div id="metrics"></div><p id="limit"></p><h3>Complete report JSON</h3><pre id="preview"></pre></section>
+<footer><a href="https://www.biocancer.ai/developers/">Original public sandbox</a> · <a href="../data/publications.json">Public research resource catalogue</a> · <a href="https://github.com/adnanelbakri/biocancer-causal-lab">Independent Python causal lab</a></footer>
+</main>
+<script src="../src/investigate.js"></script><script src="../src/report.js"></script><script src="sandbox.js"></script>
+</body></html>

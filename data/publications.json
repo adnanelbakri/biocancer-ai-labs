@@ -1,0 +1,1124 @@
+[
+  {
+    "slug": "barrett-tissue",
+    "language": "en",
+    "type": "editorial_investigation",
+    "title": "The one patient who complicates the story of Barrett’s esophagus",
+    "page": "https://www.biocancer.ai/journal/barrett-tissue/",
+    "pdf": "https://www.biocancer.ai/pdf/barrett-tissue-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41467-022-29767-7",
+        "cite": "Paulson TG et al. Somatic whole genome dynamics of precancer in Barrett’s esophagus reveals features associated with disease progression. Nature Communications (2022)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa1103042",
+        "cite": "Hvid-Jensen F et al. Incidence of adenocarcinoma among patients with Barrett’s esophagus. New England Journal of Medicine (2011)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-017-02621-x",
+        "cite": "Martinez P et al. Evolution of Barrett’s esophagus through space and time at single-crypt and whole-biopsy levels. Nature Communications (2018)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41591-020-1033-y",
+        "cite": "Killcoyne S et al. Genomic copy number predicts esophageal cancer years before transformation. Nature Medicine (2020)."
+      }
+    ]
+  },
+  {
+    "slug": "normal-esophagus",
+    "language": "en",
+    "type": "editorial_investigation",
+    "title": "The 80% headline and the nine people behind it",
+    "page": "https://www.biocancer.ai/journal/normal-esophagus/",
+    "pdf": "https://www.biocancer.ai/pdf/normal-esophagus-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1126/science.aau3879",
+        "cite": "Martincorena I et al. Somatic mutant clones colonize the human esophagus with age. Science (2018)."
+      },
+      {
+        "url": "https://doi.org/10.1126/science.aaa6806",
+        "cite": "Martincorena I et al. High burden and pervasive positive selection of somatic mutations in normal human skin. Science (2015)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41586-018-0811-x",
+        "cite": "Yokoyama A et al. Age-related remodelling of oesophageal epithelia by mutated cancer drivers. Nature (2019)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41588-022-01280-z",
+        "cite": "Abby E et al. Notch1 mutations drive clonal expansion in normal esophageal epithelium but impair tumor growth. Nature Genetics (2023)."
+      }
+    ]
+  },
+  {
+    "slug": "cell-competition",
+    "language": "en",
+    "type": "editorial_investigation",
+    "title": "The disappearing lesions in a mouse esophagus",
+    "page": "https://www.biocancer.ai/journal/cell-competition/",
+    "pdf": "https://www.biocancer.ai/pdf/cell-competition-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41586-021-03965-7",
+        "cite": "Colom B et al. Mutant clones in normal epithelium outcompete and eliminate emerging tumours. Nature (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41588-020-0624-3",
+        "cite": "Colom B et al. Spatial competition shapes the dynamic mutational landscape of normal esophageal epithelium. Nature Genetics (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1126/science.aau3879",
+        "cite": "Martincorena I et al. Somatic mutant clones colonize the human esophagus with age. Science (2018)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-022-33945-y",
+        "cite": "Murai K et al. p53 mutation in normal esophagus promotes multiple stages of carcinogenesis but is constrained by clonal competition. Nature Communications (2022)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41588-022-01280-z",
+        "cite": "Abby E et al. Notch1 mutations drive clonal expansion in normal esophageal epithelium but impair tumor growth. Nature Genetics (2023)."
+      }
+    ]
+  },
+  {
+    "slug": "hpv-simulation",
+    "language": "en",
+    "type": "editorial_investigation",
+    "title": "Persistent HPV and the invisible date in a medical record",
+    "page": "https://www.biocancer.ai/journal/hpv-simulation/",
+    "pdf": "https://www.biocancer.ai/pdf/hpv-simulation-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1093/jnci/djn044",
+        "cite": "Rodríguez AC et al. Rapid clearance of human papillomavirus and implications for clinical focus on persistent infections. JNCI (2008)."
+      },
+      {
+        "url": "https://doi.org/10.1093/jnci/djq356",
+        "cite": "Kjær SK et al. Long-term absolute risk of cervical intraepithelial neoplasia grade 3 or worse following human papillomavirus infection. JNCI (2010)."
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.ppat.1008376",
+        "cite": "Usyk M et al. Cervicovaginal microbiome and natural history of HPV in a longitudinal study. PLOS Pathogens (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-020-15856-y",
+        "cite": "Mitra A et al. The vaginal microbiota associates with the regression of untreated cervical intraepithelial neoplasia 2 lesions. Nature Communications (2020)."
+      }
+    ]
+  },
+  {
+    "slug": "colon-time",
+    "language": "en",
+    "type": "editorial_investigation",
+    "title": "Five cancers, three answers. How much did removing polyps prevent?",
+    "page": "https://www.biocancer.ai/journal/colon-time/",
+    "pdf": "https://www.biocancer.ai/pdf/colon-time-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1056/NEJM199304013281301",
+        "cite": "Winawer SJ et al. Randomized comparison of surveillance intervals after colonoscopic removal of newly diagnosed adenomatous polyps. N Engl J Med (1993)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJM199312303292701",
+        "cite": "Winawer SJ et al. Prevention of colorectal cancer by colonoscopic polypectomy. N Engl J Med (1993)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa1100370",
+        "cite": "Zauber AG et al. Colonoscopic polypectomy and long-term prevention of colorectal-cancer deaths. N Engl J Med (2012)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa2208375",
+        "cite": "Bretthauer M et al. Effect of colonoscopy screening on risks of colorectal cancer and related death. N Engl J Med (2022)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42102826/",
+        "cite": "Kaminski MF et al. Long-term effects of colonoscopy screening on colorectal cancer incidence and mortality. Lancet (2026)."
+      }
+    ]
+  },
+  {
+    "slug": "lung-trajectories",
+    "language": "en",
+    "type": "editorial_investigation",
+    "title": "The bronchial lesion that disappeared for one biopsy",
+    "page": "https://www.biocancer.ai/journal/lung-trajectories/",
+    "pdf": "https://www.biocancer.ai/pdf/lung-trajectories-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41591-018-0323-0",
+        "cite": "Teixeira VH et al. Deciphering the genomic, epigenomic, and transcriptomic landscapes of pre-invasive lung cancer lesions. Nat Med (2019), Extended Data Fig. 4."
+      },
+      {
+        "url": "https://doi.org/10.1136/thx.2005.052191",
+        "cite": "George PJ et al. Surveillance for the detection of early lung cancer in patients with bronchial dysplasia. Thorax (2007)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26275031/",
+        "cite": "van Boerdonk RAA et al. Close surveillance with long-term follow-up of subjects with preinvasive endobronchial lesions. Am J Respir Crit Care Med (2015)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32690541/",
+        "cite": "Pennycuick A et al. Immune surveillance in clinical regression of preinvasive squamous cell lung cancer. Cancer Discov (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-019-09834-2",
+        "cite": "Beane JE et al. Molecular subtyping reveals immune alterations associated with progression of bronchial premalignant lesions. Nat Commun (2019)."
+      }
+    ]
+  },
+  {
+    "slug": "screening-denominator",
+    "language": "en",
+    "type": "editorial_investigation",
+    "title": "A blood test flagged 92 people. What happened next?",
+    "page": "https://www.biocancer.ai/journal/screening-denominator/",
+    "pdf": "https://www.biocancer.ai/pdf/screening-denominator-en.pdf",
+    "references": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37805216/",
+        "cite": "Schrag D et al. Blood-based tests for multicancer early detection (PATHFINDER). A prospective cohort study. Lancet (2023)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34176681/",
+        "cite": "Klein EA et al. Clinical validation of a targeted methylation-based multi-cancer early detection test using an independent validation set. Ann Oncol (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41591-026-04652-8",
+        "cite": "Neal RD et al. Performance of a multi-cancer early detection test in the randomized controlled NHS-Galleri trial. Nat Med (2026)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa2505723",
+        "cite": "Sasieni P et al. Effect of screening with multicancer early-detection test on late-stage cancer diagnosis. N Engl J Med (2026)."
+      }
+    ]
+  },
+  {
+    "slug": "organ-age",
+    "language": "en",
+    "type": "editorial_investigation",
+    "title": "What would it take to say a lung had grown younger?",
+    "page": "https://www.biocancer.ai/journal/organ-age/",
+    "pdf": "https://www.biocancer.ai/pdf/organ-age-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41586-023-06802-1",
+        "cite": "Oh HS et al. Organ aging signatures in the plasma proteome track health and disease. Nature (2023)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41591-025-03798-1",
+        "cite": "Oh HS et al. Plasma proteomics links brain and immune system aging with healthspan and longevity. Nature Medicine (2025)."
+      },
+      {
+        "url": "https://doi.org/10.1016/j.landig.2025.01.006",
+        "cite": "Kivimäki M et al. Proteomic organ-specific ageing signatures and 20-year risk of age-related diseases: the Whitehall II observational cohort study. The Lancet Digital Health (2025)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s43587-025-00928-9",
+        "cite": "Wen J. Refining the generation, interpretation and application of multi-organ, multi-omics biological aging clocks. Nature Aging (2025)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41746-025-01910-w",
+        "cite": "Tudor BH et al. A scoping review of human digital twins in healthcare applications and usage patterns. npj Digital Medicine (2025)."
+      }
+    ]
+  },
+  {
+    "slug": "repurposing",
+    "language": "en",
+    "type": "editorial_investigation",
+    "title": "Metformin and breast cancer. What happened to the threefold signal?",
+    "page": "https://www.biocancer.ai/journal/repurposing/",
+    "pdf": "https://www.biocancer.ai/pdf/repurposing-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1200/JCO.2009.19.6410",
+        "cite": "Jiralerspong S et al. Metformin and pathologic complete responses to neoadjuvant chemotherapy in diabetic patients with breast cancer. Journal of Clinical Oncology (2009)."
+      },
+      {
+        "url": "https://doi.org/10.2337/dc12-2535",
+        "cite": "Lega IC et al. Association between metformin therapy and mortality after breast cancer: a population-based study. Diabetes Care (2013)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41523-021-00275-z",
+        "cite": "Goodwin PJ et al. Effect of metformin versus placebo on metabolic factors in the MA.32 randomized breast cancer trial. npj Breast Cancer (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1001/jama.2022.6147",
+        "cite": "Goodwin PJ et al. Effect of Metformin vs Placebo on Invasive Disease-Free Survival in Patients With Breast Cancer: The MA.32 Randomized Clinical Trial. JAMA (2022)."
+      },
+      {
+        "url": "https://doi.org/10.1200/JCO.23.00296",
+        "cite": "Goodwin PJ et al. Effect of Metformin Versus Placebo on New Primary Cancers in Canadian Cancer Trials Group MA.32: A Secondary Analysis of a Phase III Randomized Double-Blind Trial in Early Breast Cancer. Journal of Clinical Oncology (2023)."
+      }
+    ]
+  },
+  {
+    "slug": "unseen-hospital",
+    "language": "en",
+    "type": "editorial_investigation",
+    "title": "What if the AI recognized the hospital?",
+    "page": "https://www.biocancer.ai/journal/unseen-hospital/",
+    "pdf": "https://www.biocancer.ai/pdf/unseen-hospital-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41467-021-24698-1",
+        "cite": "Howard FM et al. The impact of site-specific digital histology signatures on deep learning model accuracy and bias. Nature Communications (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1007/978-3-030-68763-2_13",
+        "cite": "Bussola N et al. AI Slipping on Tiles: Data Leakage in Digital Pathology. Pattern Recognition. ICPR International Workshops and Challenges (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1080/01478885.2026.2643973",
+        "cite": "Pye H et al. A look at scanner introduced variation in contrast, resolution, and colour across nine different models of whole slide imaging (WSI) scanner. Journal of Histotechnology (2026)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41379-021-00859-x",
+        "cite": "Schömig-Markiefka B et al. Quality control stress test for deep learning-based diagnostic model in digital pathology. Modern Pathology (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1053/j.gastro.2020.06.021",
+        "cite": "Echle A et al. Clinical-Grade Detection of Microsatellite Instability in Colorectal Tumors by Deep Learning. Gastroenterology (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1148/radiology.143.1.7063747",
+        "cite": "Hanley JA, McNeil BJ. The meaning and use of the area under a receiver operating characteristic (ROC) curve. Radiology (1982)."
+      }
+    ]
+  },
+  {
+    "slug": "spatial-audit",
+    "language": "en",
+    "type": "pilot",
+    "title": "Would a tissue biomarker survive a change of scanner?",
+    "page": "https://www.biocancer.ai/labs/",
+    "pdf": "https://www.biocancer.ai/pdf/spatial-audit-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1016/j.cell.2020.07.005",
+        "cite": "Schürch CM et al. Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front. Cell (2020)."
+      },
+      {
+        "url": "https://doi.org/10.2202/1544-6115.1585",
+        "cite": "Phipson B, Smyth GK. Permutation P-values should never be zero. Statistical Applications in Genetics and Molecular Biology (2010)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-021-24698-1",
+        "cite": "Howard FM et al. The impact of site-specific digital histology signatures on deep learning model accuracy and bias. Nature Communications (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1136/bmj-2023-078378",
+        "cite": "Collins GS et al. TRIPOD+AI statement. BMJ (2024)."
+      }
+    ]
+  },
+  {
+    "slug": "population-audit",
+    "language": "en",
+    "type": "pilot",
+    "title": "Of 377 alerts, how many would change a decision?",
+    "page": "https://www.biocancer.ai/labs/",
+    "pdf": "https://www.biocancer.ai/pdf/population-audit-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1136/bmj.309.6947.102",
+        "cite": "Altman DG, Bland JM. Diagnostic tests 2. Predictive values. BMJ (1994), 309, 102."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37805216/",
+        "cite": "Schrag D et al. Blood-based tests for multicancer early detection (PATHFINDER). The Lancet (2023), 402, 1251–1260."
+      },
+      {
+        "url": "https://doi.org/10.1136/bmj.h5527",
+        "cite": "Bossuyt PM et al. STARD 2015. Updated reporting guidelines for diagnostic accuracy studies. BMJ (2015), 351, h5527."
+      },
+      {
+        "url": "https://www.cancer.gov/about-cancer/screening/hp-screening-overview-pdq",
+        "cite": "National Cancer Institute. Cancer Screening Overview (PDQ®). Health Professional Version."
+      }
+    ]
+  },
+  {
+    "slug": "site-audit",
+    "language": "en",
+    "type": "pilot",
+    "title": "University pilot · Can a model travel between hospitals?",
+    "page": "https://www.biocancer.ai/labs/",
+    "pdf": "https://www.biocancer.ai/pdf/site-audit-en.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41467-021-24698-1",
+        "cite": "Howard FM et al. The impact of site-specific digital histology signatures on deep learning model accuracy and bias. Nature Communications (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1148/radiology.143.1.7063747",
+        "cite": "Hanley JA, McNeil BJ. The meaning and use of the area under a receiver operating characteristic (ROC) curve. Radiology (1982)."
+      },
+      {
+        "url": "https://doi.org/10.1002/sim.8673",
+        "cite": "Meisner A et al. Developing biomarker combinations in multicenter studies via direct maximization and penalization. Statistics in Medicine (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1007/978-3-030-68763-2_13",
+        "cite": "Bussola N et al. AI Slipping on Tiles: Data Leakage in Digital Pathology. Pattern Recognition. ICPR International Workshops and Challenges (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1080/01478885.2026.2643973",
+        "cite": "Pye H et al. A look at scanner introduced variation in contrast, resolution, and colour across nine different models of whole slide imaging (WSI) scanner. Journal of Histotechnology (2026)."
+      },
+      {
+        "url": "https://doi.org/10.1002/sim.9025",
+        "cite": "Riley RD et al. Minimum sample size for external validation of a clinical prediction model with a binary outcome. Statistics in Medicine (2021)."
+      }
+    ]
+  },
+  {
+    "slug": "barrett-tissue",
+    "language": "fr",
+    "type": "editorial_investigation",
+    "title": "Œsophage de Barrett, le patient qui complique l’enquête",
+    "page": "https://www.biocancer.ai/fr/journal/barrett-tissue/",
+    "pdf": "https://www.biocancer.ai/pdf/barrett-tissue-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41467-022-29767-7",
+        "cite": "Paulson TG et al. Somatic whole genome dynamics of precancer in Barrett’s esophagus reveals features associated with disease progression. Nature Communications (2022)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa1103042",
+        "cite": "Hvid-Jensen F et al. Incidence of adenocarcinoma among patients with Barrett’s esophagus. New England Journal of Medicine (2011)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-017-02621-x",
+        "cite": "Martinez P et al. Evolution of Barrett’s esophagus through space and time at single-crypt and whole-biopsy levels. Nature Communications (2018)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41591-020-1033-y",
+        "cite": "Killcoyne S et al. Genomic copy number predicts esophageal cancer years before transformation. Nature Medicine (2020)."
+      }
+    ]
+  },
+  {
+    "slug": "normal-esophagus",
+    "language": "fr",
+    "type": "editorial_investigation",
+    "title": "Les neuf personnes derrière le chiffre de 80 %",
+    "page": "https://www.biocancer.ai/fr/journal/normal-esophagus/",
+    "pdf": "https://www.biocancer.ai/pdf/normal-esophagus-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1126/science.aau3879",
+        "cite": "Martincorena I et al. Somatic mutant clones colonize the human esophagus with age. Science (2018)."
+      },
+      {
+        "url": "https://doi.org/10.1126/science.aaa6806",
+        "cite": "Martincorena I et al. High burden and pervasive positive selection of somatic mutations in normal human skin. Science (2015)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41586-018-0811-x",
+        "cite": "Yokoyama A et al. Age-related remodelling of oesophageal epithelia by mutated cancer drivers. Nature (2019)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41588-022-01280-z",
+        "cite": "Abby E et al. Notch1 mutations drive clonal expansion in normal esophageal epithelium but impair tumor growth. Nature Genetics (2023)."
+      }
+    ]
+  },
+  {
+    "slug": "cell-competition",
+    "language": "fr",
+    "type": "editorial_investigation",
+    "title": "Les lésions disparues de l’œsophage de souris",
+    "page": "https://www.biocancer.ai/fr/journal/cell-competition/",
+    "pdf": "https://www.biocancer.ai/pdf/cell-competition-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41586-021-03965-7",
+        "cite": "Colom B et al. Mutant clones in normal epithelium outcompete and eliminate emerging tumours. Nature (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41588-020-0624-3",
+        "cite": "Colom B et al. Spatial competition shapes the dynamic mutational landscape of normal esophageal epithelium. Nature Genetics (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1126/science.aau3879",
+        "cite": "Martincorena I et al. Somatic mutant clones colonize the human esophagus with age. Science (2018)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-022-33945-y",
+        "cite": "Murai K et al. p53 mutation in normal esophagus promotes multiple stages of carcinogenesis but is constrained by clonal competition. Nature Communications (2022)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41588-022-01280-z",
+        "cite": "Abby E et al. Notch1 mutations drive clonal expansion in normal esophageal epithelium but impair tumor growth. Nature Genetics (2023)."
+      }
+    ]
+  },
+  {
+    "slug": "hpv-simulation",
+    "language": "fr",
+    "type": "editorial_investigation",
+    "title": "HPV persistant, la date invisible du dossier médical",
+    "page": "https://www.biocancer.ai/fr/journal/hpv-simulation/",
+    "pdf": "https://www.biocancer.ai/pdf/hpv-simulation-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1093/jnci/djn044",
+        "cite": "Rodríguez AC et al. Rapid clearance of human papillomavirus and implications for clinical focus on persistent infections. JNCI (2008)."
+      },
+      {
+        "url": "https://doi.org/10.1093/jnci/djq356",
+        "cite": "Kjær SK et al. Long-term absolute risk of cervical intraepithelial neoplasia grade 3 or worse following human papillomavirus infection. JNCI (2010)."
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.ppat.1008376",
+        "cite": "Usyk M et al. Cervicovaginal microbiome and natural history of HPV in a longitudinal study. PLOS Pathogens (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-020-15856-y",
+        "cite": "Mitra A et al. The vaginal microbiota associates with the regression of untreated cervical intraepithelial neoplasia 2 lesions. Nature Communications (2020)."
+      }
+    ]
+  },
+  {
+    "slug": "colon-time",
+    "language": "fr",
+    "type": "editorial_investigation",
+    "title": "Cinq cancers, trois réponses. Que prévient l’ablation des polypes ?",
+    "page": "https://www.biocancer.ai/fr/journal/colon-time/",
+    "pdf": "https://www.biocancer.ai/pdf/colon-time-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1056/NEJM199304013281301",
+        "cite": "Winawer SJ et al. Randomized comparison of surveillance intervals after colonoscopic removal of newly diagnosed adenomatous polyps. N Engl J Med (1993)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJM199312303292701",
+        "cite": "Winawer SJ et al. Prevention of colorectal cancer by colonoscopic polypectomy. N Engl J Med (1993)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa1100370",
+        "cite": "Zauber AG et al. Colonoscopic polypectomy and long-term prevention of colorectal-cancer deaths. N Engl J Med (2012)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa2208375",
+        "cite": "Bretthauer M et al. Effect of colonoscopy screening on risks of colorectal cancer and related death. N Engl J Med (2022)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42102826/",
+        "cite": "Kaminski MF et al. Long-term effects of colonoscopy screening on colorectal cancer incidence and mortality. Lancet (2026)."
+      }
+    ]
+  },
+  {
+    "slug": "lung-trajectories",
+    "language": "fr",
+    "type": "editorial_investigation",
+    "title": "La lésion bronchique qui avait disparu le temps d’une biopsie",
+    "page": "https://www.biocancer.ai/fr/journal/lung-trajectories/",
+    "pdf": "https://www.biocancer.ai/pdf/lung-trajectories-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41591-018-0323-0",
+        "cite": "Teixeira VH et al. Deciphering the genomic, epigenomic, and transcriptomic landscapes of pre-invasive lung cancer lesions. Nat Med (2019), Extended Data Fig. 4."
+      },
+      {
+        "url": "https://doi.org/10.1136/thx.2005.052191",
+        "cite": "George PJ et al. Surveillance for the detection of early lung cancer in patients with bronchial dysplasia. Thorax (2007)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26275031/",
+        "cite": "van Boerdonk RAA et al. Close surveillance with long-term follow-up of subjects with preinvasive endobronchial lesions. Am J Respir Crit Care Med (2015)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32690541/",
+        "cite": "Pennycuick A et al. Immune surveillance in clinical regression of preinvasive squamous cell lung cancer. Cancer Discov (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-019-09834-2",
+        "cite": "Beane JE et al. Molecular subtyping reveals immune alterations associated with progression of bronchial premalignant lesions. Nat Commun (2019)."
+      }
+    ]
+  },
+  {
+    "slug": "screening-denominator",
+    "language": "fr",
+    "type": "editorial_investigation",
+    "title": "Un test sanguin a alerté 92 personnes. Que leur est-il arrivé ?",
+    "page": "https://www.biocancer.ai/fr/journal/screening-denominator/",
+    "pdf": "https://www.biocancer.ai/pdf/screening-denominator-fr.pdf",
+    "references": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37805216/",
+        "cite": "Schrag D et al. Blood-based tests for multicancer early detection (PATHFINDER). A prospective cohort study. Lancet (2023)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34176681/",
+        "cite": "Klein EA et al. Clinical validation of a targeted methylation-based multi-cancer early detection test using an independent validation set. Ann Oncol (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41591-026-04652-8",
+        "cite": "Neal RD et al. Performance of a multi-cancer early detection test in the randomized controlled NHS-Galleri trial. Nat Med (2026)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa2505723",
+        "cite": "Sasieni P et al. Effect of screening with multicancer early-detection test on late-stage cancer diagnosis. N Engl J Med (2026)."
+      }
+    ]
+  },
+  {
+    "slug": "organ-age",
+    "language": "fr",
+    "type": "editorial_investigation",
+    "title": "À quelles conditions pourrait-on dire qu’un poumon a rajeuni ?",
+    "page": "https://www.biocancer.ai/fr/journal/organ-age/",
+    "pdf": "https://www.biocancer.ai/pdf/organ-age-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41586-023-06802-1",
+        "cite": "Oh HS et al. Organ aging signatures in the plasma proteome track health and disease. Nature (2023)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41591-025-03798-1",
+        "cite": "Oh HS et al. Plasma proteomics links brain and immune system aging with healthspan and longevity. Nature Medicine (2025)."
+      },
+      {
+        "url": "https://doi.org/10.1016/j.landig.2025.01.006",
+        "cite": "Kivimäki M et al. Proteomic organ-specific ageing signatures and 20-year risk of age-related diseases: the Whitehall II observational cohort study. The Lancet Digital Health (2025)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s43587-025-00928-9",
+        "cite": "Wen J. Refining the generation, interpretation and application of multi-organ, multi-omics biological aging clocks. Nature Aging (2025)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41746-025-01910-w",
+        "cite": "Tudor BH et al. A scoping review of human digital twins in healthcare applications and usage patterns. npj Digital Medicine (2025)."
+      }
+    ]
+  },
+  {
+    "slug": "repurposing",
+    "language": "fr",
+    "type": "editorial_investigation",
+    "title": "Metformine et cancer du sein. Où est passé le rapport de un à trois ?",
+    "page": "https://www.biocancer.ai/fr/journal/repurposing/",
+    "pdf": "https://www.biocancer.ai/pdf/repurposing-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1200/JCO.2009.19.6410",
+        "cite": "Jiralerspong S et al. Metformin and pathologic complete responses to neoadjuvant chemotherapy in diabetic patients with breast cancer. Journal of Clinical Oncology (2009)."
+      },
+      {
+        "url": "https://doi.org/10.2337/dc12-2535",
+        "cite": "Lega IC et al. Association between metformin therapy and mortality after breast cancer: a population-based study. Diabetes Care (2013)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41523-021-00275-z",
+        "cite": "Goodwin PJ et al. Effect of metformin versus placebo on metabolic factors in the MA.32 randomized breast cancer trial. npj Breast Cancer (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1001/jama.2022.6147",
+        "cite": "Goodwin PJ et al. Effect of Metformin vs Placebo on Invasive Disease-Free Survival in Patients With Breast Cancer: The MA.32 Randomized Clinical Trial. JAMA (2022)."
+      },
+      {
+        "url": "https://doi.org/10.1200/JCO.23.00296",
+        "cite": "Goodwin PJ et al. Effect of Metformin Versus Placebo on New Primary Cancers in Canadian Cancer Trials Group MA.32: A Secondary Analysis of a Phase III Randomized Double-Blind Trial in Early Breast Cancer. Journal of Clinical Oncology (2023)."
+      }
+    ]
+  },
+  {
+    "slug": "unseen-hospital",
+    "language": "fr",
+    "type": "editorial_investigation",
+    "title": "Et si l’IA avait reconnu l’hôpital ?",
+    "page": "https://www.biocancer.ai/fr/journal/unseen-hospital/",
+    "pdf": "https://www.biocancer.ai/pdf/unseen-hospital-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41467-021-24698-1",
+        "cite": "Howard FM et al. The impact of site-specific digital histology signatures on deep learning model accuracy and bias. Nature Communications (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1007/978-3-030-68763-2_13",
+        "cite": "Bussola N et al. AI Slipping on Tiles: Data Leakage in Digital Pathology. Pattern Recognition. ICPR International Workshops and Challenges (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1080/01478885.2026.2643973",
+        "cite": "Pye H et al. A look at scanner introduced variation in contrast, resolution, and colour across nine different models of whole slide imaging (WSI) scanner. Journal of Histotechnology (2026)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41379-021-00859-x",
+        "cite": "Schömig-Markiefka B et al. Quality control stress test for deep learning-based diagnostic model in digital pathology. Modern Pathology (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1053/j.gastro.2020.06.021",
+        "cite": "Echle A et al. Clinical-Grade Detection of Microsatellite Instability in Colorectal Tumors by Deep Learning. Gastroenterology (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1148/radiology.143.1.7063747",
+        "cite": "Hanley JA, McNeil BJ. The meaning and use of the area under a receiver operating characteristic (ROC) curve. Radiology (1982)."
+      }
+    ]
+  },
+  {
+    "slug": "spatial-audit",
+    "language": "fr",
+    "type": "pilot",
+    "title": "Le biomarqueur résisterait-il à un changement de scanner ?",
+    "page": "https://www.biocancer.ai/fr/labs/",
+    "pdf": "https://www.biocancer.ai/pdf/spatial-audit-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1016/j.cell.2020.07.005",
+        "cite": "Schürch CM et al. Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front. Cell (2020)."
+      },
+      {
+        "url": "https://doi.org/10.2202/1544-6115.1585",
+        "cite": "Phipson B, Smyth GK. Permutation P-values should never be zero. Statistical Applications in Genetics and Molecular Biology (2010)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-021-24698-1",
+        "cite": "Howard FM et al. The impact of site-specific digital histology signatures on deep learning model accuracy and bias. Nature Communications (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1136/bmj-2023-078378",
+        "cite": "Collins GS et al. TRIPOD+AI statement. BMJ (2024)."
+      }
+    ]
+  },
+  {
+    "slug": "population-audit",
+    "language": "fr",
+    "type": "pilot",
+    "title": "Sur 377 alertes, lesquelles changent vraiment la décision ?",
+    "page": "https://www.biocancer.ai/fr/labs/",
+    "pdf": "https://www.biocancer.ai/pdf/population-audit-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1136/bmj.309.6947.102",
+        "cite": "Altman DG, Bland JM. Diagnostic tests 2. Predictive values. BMJ (1994), 309, 102."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37805216/",
+        "cite": "Schrag D et al. Blood-based tests for multicancer early detection (PATHFINDER). The Lancet (2023), 402, 1251–1260."
+      },
+      {
+        "url": "https://doi.org/10.1136/bmj.h5527",
+        "cite": "Bossuyt PM et al. STARD 2015. Updated reporting guidelines for diagnostic accuracy studies. BMJ (2015), 351, h5527."
+      },
+      {
+        "url": "https://www.cancer.gov/about-cancer/screening/hp-screening-overview-pdq",
+        "cite": "National Cancer Institute. Cancer Screening Overview (PDQ®). Health Professional Version."
+      }
+    ]
+  },
+  {
+    "slug": "site-audit",
+    "language": "fr",
+    "type": "pilot",
+    "title": "Pilote universitaire · Le modèle résiste-t-il à un changement d’hôpital ?",
+    "page": "https://www.biocancer.ai/fr/labs/",
+    "pdf": "https://www.biocancer.ai/pdf/site-audit-fr.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41467-021-24698-1",
+        "cite": "Howard FM et al. The impact of site-specific digital histology signatures on deep learning model accuracy and bias. Nature Communications (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1148/radiology.143.1.7063747",
+        "cite": "Hanley JA, McNeil BJ. The meaning and use of the area under a receiver operating characteristic (ROC) curve. Radiology (1982)."
+      },
+      {
+        "url": "https://doi.org/10.1002/sim.8673",
+        "cite": "Meisner A et al. Developing biomarker combinations in multicenter studies via direct maximization and penalization. Statistics in Medicine (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1007/978-3-030-68763-2_13",
+        "cite": "Bussola N et al. AI Slipping on Tiles: Data Leakage in Digital Pathology. Pattern Recognition. ICPR International Workshops and Challenges (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1080/01478885.2026.2643973",
+        "cite": "Pye H et al. A look at scanner introduced variation in contrast, resolution, and colour across nine different models of whole slide imaging (WSI) scanner. Journal of Histotechnology (2026)."
+      },
+      {
+        "url": "https://doi.org/10.1002/sim.9025",
+        "cite": "Riley RD et al. Minimum sample size for external validation of a clinical prediction model with a binary outcome. Statistics in Medicine (2021)."
+      }
+    ]
+  },
+  {
+    "slug": "barrett-tissue",
+    "language": "ar",
+    "type": "editorial_investigation",
+    "title": "مريء باريت والمريض الذي عقّد الحكاية",
+    "page": "https://www.biocancer.ai/ar/journal/barrett-tissue/",
+    "pdf": "https://www.biocancer.ai/pdf/barrett-tissue-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41467-022-29767-7",
+        "cite": "Paulson TG et al. Somatic whole genome dynamics of precancer in Barrett’s esophagus reveals features associated with disease progression. Nature Communications (2022)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa1103042",
+        "cite": "Hvid-Jensen F et al. Incidence of adenocarcinoma among patients with Barrett’s esophagus. New England Journal of Medicine (2011)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-017-02621-x",
+        "cite": "Martinez P et al. Evolution of Barrett’s esophagus through space and time at single-crypt and whole-biopsy levels. Nature Communications (2018)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41591-020-1033-y",
+        "cite": "Killcoyne S et al. Genomic copy number predicts esophageal cancer years before transformation. Nature Medicine (2020)."
+      }
+    ]
+  },
+  {
+    "slug": "normal-esophagus",
+    "language": "ar",
+    "type": "editorial_investigation",
+    "title": "تسعة أشخاص وراء رقم الـ80%",
+    "page": "https://www.biocancer.ai/ar/journal/normal-esophagus/",
+    "pdf": "https://www.biocancer.ai/pdf/normal-esophagus-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1126/science.aau3879",
+        "cite": "Martincorena I et al. Somatic mutant clones colonize the human esophagus with age. Science (2018)."
+      },
+      {
+        "url": "https://doi.org/10.1126/science.aaa6806",
+        "cite": "Martincorena I et al. High burden and pervasive positive selection of somatic mutations in normal human skin. Science (2015)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41586-018-0811-x",
+        "cite": "Yokoyama A et al. Age-related remodelling of oesophageal epithelia by mutated cancer drivers. Nature (2019)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41588-022-01280-z",
+        "cite": "Abby E et al. Notch1 mutations drive clonal expansion in normal esophageal epithelium but impair tumor growth. Nature Genetics (2023)."
+      }
+    ]
+  },
+  {
+    "slug": "cell-competition",
+    "language": "ar",
+    "type": "editorial_investigation",
+    "title": "الآفات التي اختفت من مريء الفئران",
+    "page": "https://www.biocancer.ai/ar/journal/cell-competition/",
+    "pdf": "https://www.biocancer.ai/pdf/cell-competition-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41586-021-03965-7",
+        "cite": "Colom B et al. Mutant clones in normal epithelium outcompete and eliminate emerging tumours. Nature (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41588-020-0624-3",
+        "cite": "Colom B et al. Spatial competition shapes the dynamic mutational landscape of normal esophageal epithelium. Nature Genetics (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1126/science.aau3879",
+        "cite": "Martincorena I et al. Somatic mutant clones colonize the human esophagus with age. Science (2018)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-022-33945-y",
+        "cite": "Murai K et al. p53 mutation in normal esophagus promotes multiple stages of carcinogenesis but is constrained by clonal competition. Nature Communications (2022)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41588-022-01280-z",
+        "cite": "Abby E et al. Notch1 mutations drive clonal expansion in normal esophageal epithelium but impair tumor growth. Nature Genetics (2023)."
+      }
+    ]
+  },
+  {
+    "slug": "hpv-simulation",
+    "language": "ar",
+    "type": "editorial_investigation",
+    "title": "استمرار فيروس الورم الحليمي والتاريخ الغائب عن الملف الطبي",
+    "page": "https://www.biocancer.ai/ar/journal/hpv-simulation/",
+    "pdf": "https://www.biocancer.ai/pdf/hpv-simulation-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1093/jnci/djn044",
+        "cite": "Rodríguez AC et al. Rapid clearance of human papillomavirus and implications for clinical focus on persistent infections. JNCI (2008)."
+      },
+      {
+        "url": "https://doi.org/10.1093/jnci/djq356",
+        "cite": "Kjær SK et al. Long-term absolute risk of cervical intraepithelial neoplasia grade 3 or worse following human papillomavirus infection. JNCI (2010)."
+      },
+      {
+        "url": "https://doi.org/10.1371/journal.ppat.1008376",
+        "cite": "Usyk M et al. Cervicovaginal microbiome and natural history of HPV in a longitudinal study. PLOS Pathogens (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-020-15856-y",
+        "cite": "Mitra A et al. The vaginal microbiota associates with the regression of untreated cervical intraepithelial neoplasia 2 lesions. Nature Communications (2020)."
+      }
+    ]
+  },
+  {
+    "slug": "colon-time",
+    "language": "ar",
+    "type": "editorial_investigation",
+    "title": "خمس إصابات وثلاث إجابات. كم سرطاناً منع استئصال السلائل؟",
+    "page": "https://www.biocancer.ai/ar/journal/colon-time/",
+    "pdf": "https://www.biocancer.ai/pdf/colon-time-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1056/NEJM199304013281301",
+        "cite": "Winawer SJ et al. Randomized comparison of surveillance intervals after colonoscopic removal of newly diagnosed adenomatous polyps. N Engl J Med (1993)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJM199312303292701",
+        "cite": "Winawer SJ et al. Prevention of colorectal cancer by colonoscopic polypectomy. N Engl J Med (1993)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa1100370",
+        "cite": "Zauber AG et al. Colonoscopic polypectomy and long-term prevention of colorectal-cancer deaths. N Engl J Med (2012)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa2208375",
+        "cite": "Bretthauer M et al. Effect of colonoscopy screening on risks of colorectal cancer and related death. N Engl J Med (2022)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42102826/",
+        "cite": "Kaminski MF et al. Long-term effects of colonoscopy screening on colorectal cancer incidence and mortality. Lancet (2026)."
+      }
+    ]
+  },
+  {
+    "slug": "lung-trajectories",
+    "language": "ar",
+    "type": "editorial_investigation",
+    "title": "آفة في القصبات غابت عن خزعة وعادت في التالية",
+    "page": "https://www.biocancer.ai/ar/journal/lung-trajectories/",
+    "pdf": "https://www.biocancer.ai/pdf/lung-trajectories-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41591-018-0323-0",
+        "cite": "Teixeira VH et al. Deciphering the genomic, epigenomic, and transcriptomic landscapes of pre-invasive lung cancer lesions. Nat Med (2019), Extended Data Fig. 4."
+      },
+      {
+        "url": "https://doi.org/10.1136/thx.2005.052191",
+        "cite": "George PJ et al. Surveillance for the detection of early lung cancer in patients with bronchial dysplasia. Thorax (2007)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26275031/",
+        "cite": "van Boerdonk RAA et al. Close surveillance with long-term follow-up of subjects with preinvasive endobronchial lesions. Am J Respir Crit Care Med (2015)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32690541/",
+        "cite": "Pennycuick A et al. Immune surveillance in clinical regression of preinvasive squamous cell lung cancer. Cancer Discov (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-019-09834-2",
+        "cite": "Beane JE et al. Molecular subtyping reveals immune alterations associated with progression of bronchial premalignant lesions. Nat Commun (2019)."
+      }
+    ]
+  },
+  {
+    "slug": "screening-denominator",
+    "language": "ar",
+    "type": "editorial_investigation",
+    "title": "أطلق فحص الدم إنذاراً لدى 92 شخصاً. ماذا حدث لهم بعد ذلك؟",
+    "page": "https://www.biocancer.ai/ar/journal/screening-denominator/",
+    "pdf": "https://www.biocancer.ai/pdf/screening-denominator-ar.pdf",
+    "references": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37805216/",
+        "cite": "Schrag D et al. Blood-based tests for multicancer early detection (PATHFINDER). A prospective cohort study. Lancet (2023)."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34176681/",
+        "cite": "Klein EA et al. Clinical validation of a targeted methylation-based multi-cancer early detection test using an independent validation set. Ann Oncol (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41591-026-04652-8",
+        "cite": "Neal RD et al. Performance of a multi-cancer early detection test in the randomized controlled NHS-Galleri trial. Nat Med (2026)."
+      },
+      {
+        "url": "https://doi.org/10.1056/NEJMoa2505723",
+        "cite": "Sasieni P et al. Effect of screening with multicancer early-detection test on late-stage cancer diagnosis. N Engl J Med (2026)."
+      }
+    ]
+  },
+  {
+    "slug": "organ-age",
+    "language": "ar",
+    "type": "editorial_investigation",
+    "title": "متى يصحّ أن نقول إن الرئة استعادت بعض شبابها؟",
+    "page": "https://www.biocancer.ai/ar/journal/organ-age/",
+    "pdf": "https://www.biocancer.ai/pdf/organ-age-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41586-023-06802-1",
+        "cite": "Oh HS et al. Organ aging signatures in the plasma proteome track health and disease. Nature (2023)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41591-025-03798-1",
+        "cite": "Oh HS et al. Plasma proteomics links brain and immune system aging with healthspan and longevity. Nature Medicine (2025)."
+      },
+      {
+        "url": "https://doi.org/10.1016/j.landig.2025.01.006",
+        "cite": "Kivimäki M et al. Proteomic organ-specific ageing signatures and 20-year risk of age-related diseases: the Whitehall II observational cohort study. The Lancet Digital Health (2025)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s43587-025-00928-9",
+        "cite": "Wen J. Refining the generation, interpretation and application of multi-organ, multi-omics biological aging clocks. Nature Aging (2025)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41746-025-01910-w",
+        "cite": "Tudor BH et al. A scoping review of human digital twins in healthcare applications and usage patterns. npj Digital Medicine (2025)."
+      }
+    ]
+  },
+  {
+    "slug": "repurposing",
+    "language": "ar",
+    "type": "editorial_investigation",
+    "title": "الميتفورمين وسرطان الثدي. ماذا بقي من الفارق الذي بلغ ثلاثة أضعاف؟",
+    "page": "https://www.biocancer.ai/ar/journal/repurposing/",
+    "pdf": "https://www.biocancer.ai/pdf/repurposing-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1200/JCO.2009.19.6410",
+        "cite": "Jiralerspong S et al. Metformin and pathologic complete responses to neoadjuvant chemotherapy in diabetic patients with breast cancer. Journal of Clinical Oncology (2009)."
+      },
+      {
+        "url": "https://doi.org/10.2337/dc12-2535",
+        "cite": "Lega IC et al. Association between metformin therapy and mortality after breast cancer: a population-based study. Diabetes Care (2013)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41523-021-00275-z",
+        "cite": "Goodwin PJ et al. Effect of metformin versus placebo on metabolic factors in the MA.32 randomized breast cancer trial. npj Breast Cancer (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1001/jama.2022.6147",
+        "cite": "Goodwin PJ et al. Effect of Metformin vs Placebo on Invasive Disease-Free Survival in Patients With Breast Cancer: The MA.32 Randomized Clinical Trial. JAMA (2022)."
+      },
+      {
+        "url": "https://doi.org/10.1200/JCO.23.00296",
+        "cite": "Goodwin PJ et al. Effect of Metformin Versus Placebo on New Primary Cancers in Canadian Cancer Trials Group MA.32: A Secondary Analysis of a Phase III Randomized Double-Blind Trial in Early Breast Cancer. Journal of Clinical Oncology (2023)."
+      }
+    ]
+  },
+  {
+    "slug": "unseen-hospital",
+    "language": "ar",
+    "type": "editorial_investigation",
+    "title": "ماذا لو تعرّف الذكاء الاصطناعي إلى المستشفى؟",
+    "page": "https://www.biocancer.ai/ar/journal/unseen-hospital/",
+    "pdf": "https://www.biocancer.ai/pdf/unseen-hospital-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41467-021-24698-1",
+        "cite": "Howard FM et al. The impact of site-specific digital histology signatures on deep learning model accuracy and bias. Nature Communications (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1007/978-3-030-68763-2_13",
+        "cite": "Bussola N et al. AI Slipping on Tiles: Data Leakage in Digital Pathology. Pattern Recognition. ICPR International Workshops and Challenges (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1080/01478885.2026.2643973",
+        "cite": "Pye H et al. A look at scanner introduced variation in contrast, resolution, and colour across nine different models of whole slide imaging (WSI) scanner. Journal of Histotechnology (2026)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41379-021-00859-x",
+        "cite": "Schömig-Markiefka B et al. Quality control stress test for deep learning-based diagnostic model in digital pathology. Modern Pathology (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1053/j.gastro.2020.06.021",
+        "cite": "Echle A et al. Clinical-Grade Detection of Microsatellite Instability in Colorectal Tumors by Deep Learning. Gastroenterology (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1148/radiology.143.1.7063747",
+        "cite": "Hanley JA, McNeil BJ. The meaning and use of the area under a receiver operating characteristic (ROC) curve. Radiology (1982)."
+      }
+    ]
+  },
+  {
+    "slug": "spatial-audit",
+    "language": "ar",
+    "type": "pilot",
+    "title": "هل يصمد المؤشّر النسيجي إذا تغيّر ماسح الشرائح؟",
+    "page": "https://www.biocancer.ai/ar/labs/",
+    "pdf": "https://www.biocancer.ai/pdf/spatial-audit-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1016/j.cell.2020.07.005",
+        "cite": "Schürch CM et al. Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front. Cell (2020)."
+      },
+      {
+        "url": "https://doi.org/10.2202/1544-6115.1585",
+        "cite": "Phipson B, Smyth GK. Permutation P-values should never be zero. Statistical Applications in Genetics and Molecular Biology (2010)."
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-021-24698-1",
+        "cite": "Howard FM et al. The impact of site-specific digital histology signatures on deep learning model accuracy and bias. Nature Communications (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1136/bmj-2023-078378",
+        "cite": "Collins GS et al. TRIPOD+AI statement. BMJ (2024)."
+      }
+    ]
+  },
+  {
+    "slug": "population-audit",
+    "language": "ar",
+    "type": "pilot",
+    "title": "من بين 377 إنذارًا، كم منها يغيّر القرار؟",
+    "page": "https://www.biocancer.ai/ar/labs/",
+    "pdf": "https://www.biocancer.ai/pdf/population-audit-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1136/bmj.309.6947.102",
+        "cite": "Altman DG, Bland JM. Diagnostic tests 2. Predictive values. BMJ (1994), 309, 102."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37805216/",
+        "cite": "Schrag D et al. Blood-based tests for multicancer early detection (PATHFINDER). The Lancet (2023), 402, 1251–1260."
+      },
+      {
+        "url": "https://doi.org/10.1136/bmj.h5527",
+        "cite": "Bossuyt PM et al. STARD 2015. Updated reporting guidelines for diagnostic accuracy studies. BMJ (2015), 351, h5527."
+      },
+      {
+        "url": "https://www.cancer.gov/about-cancer/screening/hp-screening-overview-pdq",
+        "cite": "National Cancer Institute. Cancer Screening Overview (PDQ®). Health Professional Version."
+      }
+    ]
+  },
+  {
+    "slug": "site-audit",
+    "language": "ar",
+    "type": "pilot",
+    "title": "مشروع جامعي تجريبي · هل يصمد النموذج عند انتقاله إلى مستشفى آخر؟",
+    "page": "https://www.biocancer.ai/ar/labs/",
+    "pdf": "https://www.biocancer.ai/pdf/site-audit-ar.pdf",
+    "references": [
+      {
+        "url": "https://doi.org/10.1038/s41467-021-24698-1",
+        "cite": "Howard FM et al. The impact of site-specific digital histology signatures on deep learning model accuracy and bias. Nature Communications (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1148/radiology.143.1.7063747",
+        "cite": "Hanley JA, McNeil BJ. The meaning and use of the area under a receiver operating characteristic (ROC) curve. Radiology (1982)."
+      },
+      {
+        "url": "https://doi.org/10.1002/sim.8673",
+        "cite": "Meisner A et al. Developing biomarker combinations in multicenter studies via direct maximization and penalization. Statistics in Medicine (2020)."
+      },
+      {
+        "url": "https://doi.org/10.1007/978-3-030-68763-2_13",
+        "cite": "Bussola N et al. AI Slipping on Tiles: Data Leakage in Digital Pathology. Pattern Recognition. ICPR International Workshops and Challenges (2021)."
+      },
+      {
+        "url": "https://doi.org/10.1080/01478885.2026.2643973",
+        "cite": "Pye H et al. A look at scanner introduced variation in contrast, resolution, and colour across nine different models of whole slide imaging (WSI) scanner. Journal of Histotechnology (2026)."
+      },
+      {
+        "url": "https://doi.org/10.1002/sim.9025",
+        "cite": "Riley RD et al. Minimum sample size for external validation of a clinical prediction model with a binary outcome. Statistics in Medicine (2021)."
+      }
+    ]
+  }
+]

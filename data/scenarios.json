@@ -1,0 +1,440 @@
+{
+  "en": [
+    {
+      "name": "Bowhead whale",
+      "theme": "DNA repair",
+      "title": "Can a cell repair DNA without leaving a trace?",
+      "observed": "A bowhead whale can live for over 200 years. Its genome drew attention to DNA repair genes [1]. In laboratory comparisons, bowhead fibroblasts repaired breaks across both DNA strands more accurately. A protein abundant in these whales, CIRBP, enhanced two repair pathways in cultured human cells [2].",
+      "analogy": "Human precancerous lesions with similar initial damage might follow different paths if some accumulate fewer new errors as cells divide.",
+      "challenge": "A slower cell division rate could explain fewer new errors. If the association vanishes after accounting for proliferation, repair accuracy becomes a weaker explanation.",
+      "limit": "The human evidence here comes from cultured cells. A benefit for patients has yet to be demonstrated.",
+      "question": "In archived samples with similar proliferation rates, do stable lesions accumulate fewer new DNA rearrangements per year than progressing lesions?",
+      "id": "whale",
+      "index": 0,
+      "case": "barrett",
+      "slug": "barrett-tissue",
+      "lang": "en",
+      "latin": "Balaena mysticetus",
+      "refs": [
+        {
+          "cite": "Keane M et al. Cell Reports. 2015;10:112–122.",
+          "url": "https://doi.org/10.1016/j.celrep.2014.12.008"
+        },
+        {
+          "cite": "Firsanov D et al. Nature. 2025;648:717–725.",
+          "url": "https://doi.org/10.1038/s41586-025-09694-5"
+        }
+      ],
+      "topic": "Barrett’s esophagus",
+      "signature": "Fewer new DNA rearrangements",
+      "comparator": "More new rearrangements",
+      "factor": "Baseline proliferation",
+      "event": "Progression on later review",
+      "article": {
+        "cite": "Paulson TG et al. Somatic whole genome dynamics of precancer in Barrett’s esophagus reveals features associated with disease progression. Nature Communications (2022).",
+        "url": "https://doi.org/10.1038/s41467-022-29767-7"
+      },
+      "clinical_use": false
+    },
+    {
+      "name": "Elephant",
+      "theme": "Selective cell death",
+      "title": "When does a damaged cell give way?",
+      "observed": "After irradiation in the laboratory, 14.64% of elephant lymphocytes underwent programmed cell death, compared with 7.17% in human controls [1]. A separate study found that DNA damage activates a pathway in elephant cells in which p53 switches on LIF6, promoting cell death [2].",
+      "analogy": "In human precancerous tissue, selective removal of damaged cells at the edge of a clone might predict whether that clone will expand.",
+      "challenge": "Inflammation can also kill nearby cells. If damaged and intact cells die at similar rates, the case for selective removal weakens.",
+      "limit": "These percentages describe a laboratory response in blood cells. They cannot estimate a person’s risk of cancer.",
+      "question": "In archived serial biopsies, do clones with more selective cell death at their margins expand less over time?",
+      "id": "elephant",
+      "index": 1,
+      "case": "hpv",
+      "slug": "hpv-simulation",
+      "lang": "en",
+      "latin": "Elephantidae",
+      "refs": [
+        {
+          "cite": "Abegglen LM et al. JAMA. 2015;314:1850–1860.",
+          "url": "https://doi.org/10.1001/jama.2015.13134"
+        },
+        {
+          "cite": "Vazquez JM et al. Cell Reports. 2018;24:1765–1776.",
+          "url": "https://doi.org/10.1016/j.celrep.2018.07.042"
+        }
+      ],
+      "topic": "Persistent HPV",
+      "signature": "Selective loss of damaged cells",
+      "comparator": "No selective pattern",
+      "factor": "Initial inflammation",
+      "event": "Extension of the cervical lesion",
+      "article": {
+        "cite": "Rodríguez AC et al. Rapid clearance of human papillomavirus and implications for clinical focus on persistent infections. JNCI (2008).",
+        "url": "https://doi.org/10.1093/jnci/djn044"
+      },
+      "clinical_use": false
+    },
+    {
+      "name": "Naked mole-rat",
+      "theme": "Extracellular matrix",
+      "title": "Could the space between cells help contain a lesion?",
+      "observed": "Naked mole-rat fibroblasts secreted hyaluronan with over five times the molecular mass of the human or mouse samples studied [1]. In a separate study, mice expressing the rodent’s Has2 gene had more hyaluronan in several tissues and developed fewer cancers [2].",
+      "analogy": "In human precancerous tissue, the size of hyaluronan molecules around a lesion might help explain why some boundaries remain sharply defined.",
+      "challenge": "Local inflammation may fragment hyaluronan and alter the lesion margin at the same time. Both findings could reflect a shared cause.",
+      "limit": "Routine staining cannot establish molecular mass. These animal studies provide no evidence that taking hyaluronan prevents cancer in humans.",
+      "question": "In archived samples with molecular size measurements, do longer hyaluronan chains predict less boundary expansion at similar levels of inflammation?",
+      "id": "molerat",
+      "index": 2,
+      "case": "competition",
+      "slug": "cell-competition",
+      "lang": "en",
+      "latin": "Heterocephalus glaber",
+      "refs": [
+        {
+          "cite": "Tian X et al. Nature. 2013;499:346–349.",
+          "url": "https://doi.org/10.1038/nature12234"
+        },
+        {
+          "cite": "Zhang Z et al. Nature. 2023;621:196–205.",
+          "url": "https://doi.org/10.1038/s41586-023-06463-0"
+        }
+      ],
+      "topic": "Cell competition",
+      "signature": "Longer hyaluronan chains",
+      "comparator": "Shorter chains",
+      "factor": "Baseline inflammatory activity",
+      "event": "Expansion beyond the original boundary",
+      "article": {
+        "cite": "Colom B et al. Mutant clones in normal epithelium outcompete and eliminate emerging tumours. Nature (2021).",
+        "url": "https://doi.org/10.1038/s41586-021-03965-7"
+      },
+      "clinical_use": false
+    },
+    {
+      "name": "Thale cress",
+      "theme": "Tissue regeneration",
+      "title": "Who fills the space when a stem cell dies?",
+      "observed": "After acute DNA damage, normal roots recovered growth in about a week. Roots lacking functional SOG1 stopped growing [1]. A separate study showed how local accumulation of the plant hormone auxin and the regulator ERF115 enable neighboring cells to replenish lost vascular stem cells [2].",
+      "analogy": "In human epithelia, neighboring cells might influence whether a damaged area regains its usual structure or becomes occupied by a precancerous clone.",
+      "challenge": "A smaller initial injury might explain both an orderly margin and better recovery. Compare lesions of similar initial size and severity.",
+      "limit": "The analogy concerns how a tissue replaces lost cells. Plants and humans use different molecular signals.",
+      "question": "In archived serial biopsies, does an orderly margin predict restoration of normal tissue architecture at the next visit?",
+      "id": "plant",
+      "index": 3,
+      "case": "airway",
+      "slug": "lung-trajectories",
+      "lang": "en",
+      "latin": "Arabidopsis thaliana",
+      "refs": [
+        {
+          "cite": "Johnson RA et al. Plant Physiology. 2018;176:1665–1675.",
+          "url": "https://doi.org/10.1104/pp.17.01274"
+        },
+        {
+          "cite": "Canher B et al. PNAS. 2020;117:16667–16677.",
+          "url": "https://doi.org/10.1073/pnas.2006620117"
+        }
+      ],
+      "topic": "Airway repair",
+      "signature": "Organized epithelial edge",
+      "comparator": "Disorganized edge",
+      "factor": "Initial extent of injury",
+      "event": "Persistent disorganization at follow-up",
+      "article": {
+        "cite": "Teixeira VH et al. Deciphering the genomic, epigenomic, and transcriptomic landscapes of pre-invasive lung cancer lesions. Nat Med (2019), Extended Data Fig. 4.",
+        "url": "https://doi.org/10.1038/s41591-018-0323-0"
+      },
+      "clinical_use": false
+    }
+  ],
+  "fr": [
+    {
+      "name": "Baleine boréale",
+      "theme": "Réparation de l’ADN",
+      "title": "Peut-on réparer l’ADN sans laisser de trace ?",
+      "observed": "La baleine boréale peut vivre plus de 200 ans. Son génome a attiré l’attention sur des gènes de réparation de l’ADN [1]. En laboratoire, ses fibroblastes réparaient plus fidèlement les cassures double brin. La protéine CIRBP, abondante chez elle, a renforcé deux voies de réparation dans des cellules humaines en culture [2].",
+      "analogy": "À dommages initiaux comparables, certaines lésions précancéreuses humaines pourraient rester stables si les cellules accumulent moins d’erreurs au fil des divisions.",
+      "challenge": "Des divisions moins fréquentes pourraient expliquer ce résultat. Si l’écart disparaît à prolifération comparable, l’hypothèse d’une réparation plus fidèle perd de sa force.",
+      "limit": "Les observations chez l’humain concernent ici des cellules en culture. Le bénéfice clinique reste à démontrer.",
+      "question": "Dans les échantillons archivés, les lésions stables accumulent-elles moins de remaniements de l’ADN par an que celles qui progressent, à prolifération comparable ?",
+      "id": "whale",
+      "index": 0,
+      "case": "barrett",
+      "slug": "barrett-tissue",
+      "lang": "fr",
+      "latin": "Balaena mysticetus",
+      "refs": [
+        {
+          "cite": "Keane M et al. Cell Reports. 2015;10:112–122.",
+          "url": "https://doi.org/10.1016/j.celrep.2014.12.008"
+        },
+        {
+          "cite": "Firsanov D et al. Nature. 2025;648:717–725.",
+          "url": "https://doi.org/10.1038/s41586-025-09694-5"
+        }
+      ],
+      "topic": "Œsophage de Barrett",
+      "signature": "Peu de nouveaux remaniements de l’ADN",
+      "comparator": "Nombreux nouveaux remaniements",
+      "factor": "Prolifération initiale",
+      "event": "Progression au contrôle ultérieur",
+      "article": {
+        "cite": "Paulson TG et al. Somatic whole genome dynamics of precancer in Barrett’s esophagus reveals features associated with disease progression. Nature Communications (2022).",
+        "url": "https://doi.org/10.1038/s41467-022-29767-7"
+      },
+      "clinical_use": false
+    },
+    {
+      "name": "Éléphant",
+      "theme": "Mort cellulaire sélective",
+      "title": "Quand une cellule endommagée laisse-t-elle sa place ?",
+      "observed": "Après irradiation en laboratoire, 14,64 % des lymphocytes d’éléphants sont entrés en apoptose, contre 7,17 % chez les témoins humains [1]. Une autre étude a montré que, dans les cellules d’éléphants, la protéine p53 active le gène LIF6 en réponse aux lésions de l’ADN, favorisant la mort cellulaire [2].",
+      "analogy": "Dans un tissu humain précancéreux, l’élimination sélective des cellules endommagées en bordure d’un clone pourrait annoncer une expansion plus lente de ce clone.",
+      "challenge": "L’inflammation peut aussi tuer les cellules voisines. Si les cellules intactes meurent aussi souvent que les cellules endommagées, l’hypothèse d’une élimination sélective s’affaiblit.",
+      "limit": "Ces pourcentages décrivent la réaction de cellules sanguines en laboratoire. Ils ne mesurent pas le risque individuel de cancer.",
+      "question": "Dans les biopsies successives archivées, les clones dont la bordure présente davantage de mort cellulaire sélective s’étendent-ils moins vite ?",
+      "id": "elephant",
+      "index": 1,
+      "case": "hpv",
+      "slug": "hpv-simulation",
+      "lang": "fr",
+      "latin": "Elephantidae",
+      "refs": [
+        {
+          "cite": "Abegglen LM et al. JAMA. 2015;314:1850–1860.",
+          "url": "https://doi.org/10.1001/jama.2015.13134"
+        },
+        {
+          "cite": "Vazquez JM et al. Cell Reports. 2018;24:1765–1776.",
+          "url": "https://doi.org/10.1016/j.celrep.2018.07.042"
+        }
+      ],
+      "topic": "HPV persistant",
+      "signature": "Élimination sélective des cellules lésées",
+      "comparator": "Absence de sélection apparente",
+      "factor": "Inflammation initiale",
+      "event": "Extension de la lésion du col",
+      "article": {
+        "cite": "Rodríguez AC et al. Rapid clearance of human papillomavirus and implications for clinical focus on persistent infections. JNCI (2008).",
+        "url": "https://doi.org/10.1093/jnci/djn044"
+      },
+      "clinical_use": false
+    },
+    {
+      "name": "Rat-taupe nu",
+      "theme": "Matrice extracellulaire",
+      "title": "L’espace entre les cellules peut-il contenir une lésion ?",
+      "observed": "Les fibroblastes du rat-taupe nu sécrétaient un hyaluronane dont la masse moléculaire dépassait cinq fois celle mesurée dans les échantillons humains ou murins étudiés [1]. Dans une autre étude, les souris exprimant le gène Has2 du rat-taupe nu avaient davantage d’hyaluronane dans plusieurs tissus et développaient moins de cancers [2].",
+      "analogy": "Chez l’humain, la taille des molécules d’hyaluronane autour d’une lésion précancéreuse pourrait expliquer pourquoi certaines lésions conservent des contours bien délimités.",
+      "challenge": "L’inflammation locale pourrait à la fois fragmenter l’hyaluronane et modifier les contours de la lésion. Les deux observations auraient alors une cause commune.",
+      "limit": "Une coloration standard ne mesure pas la masse moléculaire. Ces travaux ne démontrent aucun effet préventif d’une prise d’hyaluronane chez l’humain.",
+      "question": "Dans les archives renseignant la taille des molécules, des chaînes plus longues annoncent-elles une moindre extension de la lésion à inflammation comparable ?",
+      "id": "molerat",
+      "index": 2,
+      "case": "competition",
+      "slug": "cell-competition",
+      "lang": "fr",
+      "latin": "Heterocephalus glaber",
+      "refs": [
+        {
+          "cite": "Tian X et al. Nature. 2013;499:346–349.",
+          "url": "https://doi.org/10.1038/nature12234"
+        },
+        {
+          "cite": "Zhang Z et al. Nature. 2023;621:196–205.",
+          "url": "https://doi.org/10.1038/s41586-023-06463-0"
+        }
+      ],
+      "topic": "Compétition cellulaire",
+      "signature": "Chaînes d’hyaluronane plus longues",
+      "comparator": "Chaînes plus courtes",
+      "factor": "Activité inflammatoire initiale",
+      "event": "Extension au-delà du contour initial",
+      "article": {
+        "cite": "Colom B et al. Mutant clones in normal epithelium outcompete and eliminate emerging tumours. Nature (2021).",
+        "url": "https://doi.org/10.1038/s41586-021-03965-7"
+      },
+      "clinical_use": false
+    },
+    {
+      "name": "Arabette des dames",
+      "theme": "Régénération tissulaire",
+      "title": "Qui prend la place d’une cellule souche disparue ?",
+      "observed": "Après des dommages aigus à l’ADN, la croissance des racines normales s’est rétablie en une semaine environ. Les racines privées de SOG1 fonctionnel ont cessé de pousser [1]. Une autre étude montre comment l’accumulation locale d’auxine et le régulateur ERF115 permettent aux cellules voisines de remplacer les cellules souches vasculaires perdues [2].",
+      "analogy": "Dans un épithélium humain lésé, les cellules voisines pourraient influencer le retour à l’architecture habituelle ou l’occupation de la zone par un clone précancéreux.",
+      "challenge": "Une atteinte initiale moins étendue pourrait expliquer à la fois des bords organisés et une meilleure récupération. Comparons des lésions de taille et de gravité initiales similaires.",
+      "limit": "L’analogie porte sur le remplacement des cellules perdues. Les signaux moléculaires diffèrent entre les plantes et l’humain.",
+      "question": "Dans les biopsies successives archivées, une bordure bien organisée annonce-t-elle un retour à l’architecture normale du tissu lors du contrôle suivant ?",
+      "id": "plant",
+      "index": 3,
+      "case": "airway",
+      "slug": "lung-trajectories",
+      "lang": "fr",
+      "latin": "Arabidopsis thaliana",
+      "refs": [
+        {
+          "cite": "Johnson RA et al. Plant Physiology. 2018;176:1665–1675.",
+          "url": "https://doi.org/10.1104/pp.17.01274"
+        },
+        {
+          "cite": "Canher B et al. PNAS. 2020;117:16667–16677.",
+          "url": "https://doi.org/10.1073/pnas.2006620117"
+        }
+      ],
+      "topic": "Réparation bronchique",
+      "signature": "Bordure épithéliale organisée",
+      "comparator": "Bordure désorganisée",
+      "factor": "Étendue initiale de la lésion",
+      "event": "Désorganisation persistante au contrôle",
+      "article": {
+        "cite": "Teixeira VH et al. Deciphering the genomic, epigenomic, and transcriptomic landscapes of pre-invasive lung cancer lesions. Nat Med (2019), Extended Data Fig. 4.",
+        "url": "https://doi.org/10.1038/s41591-018-0323-0"
+      },
+      "clinical_use": false
+    }
+  ],
+  "ar": [
+    {
+      "name": "الحوت مقوّس الرأس",
+      "theme": "إصلاح الحمض النووي",
+      "title": "هل تستطيع الخلية إصلاح حمضها النووي من دون أثر؟",
+      "observed": "قد يعيش هذا الحوت أكثر من 200 عام. ولفت تحليل جينومه الانتباه إلى جينات إصلاح الحمض النووي [1]. في المختبر، أصلحت خلاياه الليفية كسور شريطي الحمض النووي بدقة أعلى. وعزّز البروتين CIRBP المتوافر لديه بكثرة مسارين للإصلاح في خلايا بشرية مستزرعة [2].",
+      "analogy": "عند تقارب حجم الضرر الأولي، قد تبقى بعض الآفات البشرية السابقة للتسرطن مستقرّة إذا تراكمت في خلاياها أخطاء أقل مع توالي الانقسامات.",
+      "challenge": "قد يرجع انخفاض عدد الأخطاء إلى بطء انقسام الخلايا. إذا زال الفارق عند مقارنة أنسجة تتكاثر خلاياها بالسرعة نفسها، يضعف تفسير دقّة الإصلاح.",
+      "limit": "تقتصر الأدلة البشرية هنا على خلايا مستزرعة. ولا يزال إثبات أي فائدة للمرضى يتطلّب دراسات سريرية.",
+      "question": "في العيّنات المحفوظة المتقاربة في معدّل التكاثر، هل يقلّ عدد التغيّرات البنيوية الجديدة في الحمض النووي سنويًا في الآفات المستقرّة مقارنةً بالمتقدّمة؟",
+      "id": "whale",
+      "index": 0,
+      "case": "barrett",
+      "slug": "barrett-tissue",
+      "lang": "ar",
+      "latin": "Balaena mysticetus",
+      "refs": [
+        {
+          "cite": "Keane M et al. Cell Reports. 2015;10:112–122.",
+          "url": "https://doi.org/10.1016/j.celrep.2014.12.008"
+        },
+        {
+          "cite": "Firsanov D et al. Nature. 2025;648:717–725.",
+          "url": "https://doi.org/10.1038/s41586-025-09694-5"
+        }
+      ],
+      "topic": "مريء باريت",
+      "signature": "إعادة ترتيب أقل للحمض النووي",
+      "comparator": "إعادة ترتيب أكثر",
+      "factor": "تكاثر الخلايا في البداية",
+      "event": "تقدّم الآفة في المتابعة اللاحقة",
+      "article": {
+        "cite": "Paulson TG et al. Somatic whole genome dynamics of precancer in Barrett’s esophagus reveals features associated with disease progression. Nature Communications (2022).",
+        "url": "https://doi.org/10.1038/s41467-022-29767-7"
+      },
+      "clinical_use": false
+    },
+    {
+      "name": "الفيل",
+      "theme": "الموت الخلوي الانتقائي",
+      "title": "متى تفسح الخلية المتضررة المجال لغيرها؟",
+      "observed": "بعد التعرّض للإشعاع في المختبر، خضعت 14.64% من الخلايا اللمفاوية للفيلة للموت المبرمج، مقابل 7.17% لدى البشر في المجموعة الضابطة [1]. وبيّنت دراسة أخرى أنّ تلف الحمض النووي في خلايا الفيلة يدفع البروتين p53 إلى تنشيط الجين LIF6، ما يعزّز موت الخلية [2].",
+      "analogy": "في الأنسجة البشرية التي تظهر فيها تغيّرات سابقة للتسرطن، قد يشير التخلّص الانتقائي من الخلايا المتضررة على أطراف نسيلة خلوية إلى تباطؤ توسّعها.",
+      "challenge": "قد يقتل الالتهاب الخلايا المجاورة أيضًا. وإذا تساوت معدّلات الموت بين الخلايا السليمة والمتضررة، يضعف احتمال وجود آلية انتقائية.",
+      "limit": "تصف النسب استجابة خلايا الدم في المختبر. ولا يمكن استخدامها لتقدير احتمال إصابة شخص بالسرطان.",
+      "question": "في الخزعات المتعاقبة المحفوظة، هل تتوسّع النسائل ببطء أكبر حين يزداد الموت الانتقائي للخلايا المتضررة على أطرافها؟",
+      "id": "elephant",
+      "index": 1,
+      "case": "hpv",
+      "slug": "hpv-simulation",
+      "lang": "ar",
+      "latin": "Elephantidae",
+      "refs": [
+        {
+          "cite": "Abegglen LM et al. JAMA. 2015;314:1850–1860.",
+          "url": "https://doi.org/10.1001/jama.2015.13134"
+        },
+        {
+          "cite": "Vazquez JM et al. Cell Reports. 2018;24:1765–1776.",
+          "url": "https://doi.org/10.1016/j.celrep.2018.07.042"
+        }
+      ],
+      "topic": "استمرار فيروس الورم الحليمي البشري",
+      "signature": "زوال انتقائي للخلايا المتضررة",
+      "comparator": "غياب النمط الانتقائي",
+      "factor": "الالتهاب في البداية",
+      "event": "اتساع آفة عنق الرحم",
+      "article": {
+        "cite": "Rodríguez AC et al. Rapid clearance of human papillomavirus and implications for clinical focus on persistent infections. JNCI (2008).",
+        "url": "https://doi.org/10.1093/jnci/djn044"
+      },
+      "clinical_use": false
+    },
+    {
+      "name": "فأر الخلد العاري",
+      "theme": "المصفوفة خارج الخلية",
+      "title": "هل يسهم ما بين الخلايا في احتواء الآفة؟",
+      "observed": "أفرزت الخلايا الليفية لفأر الخلد العاري هيالورونان تجاوزت كتلته الجزيئية خمسة أضعاف ما قاسه الباحثون في العيّنات البشرية أو الفأرية المدروسة [1]. وفي دراسة أخرى، ازدادت كميّة الهيالورونان في عدّة أنسجة لدى فئران تُعبّر عن جين Has2 المأخوذ من فأر الخلد العاري، وقلّت إصابتها بالسرطان [2].",
+      "analogy": "قد يساعد حجم جزيئات الهيالورونان المحيطة بالآفة البشرية السابقة للتسرطن في تفسير بقاء حدود بعض الآفات واضحة المعالم.",
+      "challenge": "قد يؤدّي الالتهاب الموضعي إلى تفكيك الهيالورونان وتغيير حدود الآفة في آن واحد. عندها قد يكون للظاهرتين سبب مشترك.",
+      "limit": "لا يحدّد التلوين النسيجي المعتاد الكتلة الجزيئية. ولا تثبت هذه الدراسات الحيوانية أن تناول الهيالورونان يقي البشر من السرطان.",
+      "question": "في العيّنات المحفوظة الموثّقة بقياسات جزيئية، هل ترتبط السلاسل الأطول بتمدّد أقل للآفة عند تقارب شدّة الالتهاب؟",
+      "id": "molerat",
+      "index": 2,
+      "case": "competition",
+      "slug": "cell-competition",
+      "lang": "ar",
+      "latin": "Heterocephalus glaber",
+      "refs": [
+        {
+          "cite": "Tian X et al. Nature. 2013;499:346–349.",
+          "url": "https://doi.org/10.1038/nature12234"
+        },
+        {
+          "cite": "Zhang Z et al. Nature. 2023;621:196–205.",
+          "url": "https://doi.org/10.1038/s41586-023-06463-0"
+        }
+      ],
+      "topic": "التنافس الخلوي",
+      "signature": "سلاسل هيالورونان أطول",
+      "comparator": "سلاسل أقصر",
+      "factor": "نشاط الالتهاب الأولي",
+      "event": "امتداد خارج الحدود الأصلية",
+      "article": {
+        "cite": "Colom B et al. Mutant clones in normal epithelium outcompete and eliminate emerging tumours. Nature (2021).",
+        "url": "https://doi.org/10.1038/s41586-021-03965-7"
+      },
+      "clinical_use": false
+    },
+    {
+      "name": "رشاد أذن الفأر",
+      "theme": "تجدّد الأنسجة",
+      "title": "من يملأ الفراغ عند موت خلية جذعية؟",
+      "observed": "بعد تلف حاد في الحمض النووي، استعادت الجذور الطبيعية نموّها خلال أسبوع تقريبًا. وتوقّفت الجذور التي تعطّلت فيها وظيفة SOG1 عن النموّ [1]. وأظهرت دراسة أخرى كيف يتيح تراكم هرمون الأوكسين موضعيًا وعمل المنظّم ERF115 للخلايا المجاورة أن تعوّض الخلايا الجذعية الوعائية المفقودة [2].",
+      "analogy": "في النسيج الظهاري البشري، قد تؤثّر الخلايا المجاورة في استعادة المنطقة المتضرّرة لبنيتها المعتادة أو في تمدّد نسيلة خلوية سابقة للتسرطن داخلها.",
+      "challenge": "قد تفسّر الإصابة الأولية المحدودة انتظام حواف الآفة وتحسّن التعافي معًا. لذا تجدر مقارنة آفات متشابهة في الحجم والشدّة عند البداية.",
+      "limit": "تنحصر المقارنة في طريقة تعويض الخلايا المفقودة. وتختلف الإشارات الجزيئية بين النبات والإنسان.",
+      "question": "في الخزعات المتعاقبة المحفوظة، هل يشير انتظام حواف الآفة إلى استعادة النسيج بنيته الطبيعية عند الفحص التالي؟",
+      "id": "plant",
+      "index": 3,
+      "case": "airway",
+      "slug": "lung-trajectories",
+      "lang": "ar",
+      "latin": "Arabidopsis thaliana",
+      "refs": [
+        {
+          "cite": "Johnson RA et al. Plant Physiology. 2018;176:1665–1675.",
+          "url": "https://doi.org/10.1104/pp.17.01274"
+        },
+        {
+          "cite": "Canher B et al. PNAS. 2020;117:16667–16677.",
+          "url": "https://doi.org/10.1073/pnas.2006620117"
+        }
+      ],
+      "topic": "ترميم القصبات",
+      "signature": "حافة ظهارية منتظمة",
+      "comparator": "حافة غير منتظمة",
+      "factor": "نطاق الضرر الأولي",
+      "event": "استمرار اضطراب البنية في المتابعة",
+      "article": {
+        "cite": "Teixeira VH et al. Deciphering the genomic, epigenomic, and transcriptomic landscapes of pre-invasive lung cancer lesions. Nat Med (2019), Extended Data Fig. 4.",
+        "url": "https://doi.org/10.1038/s41591-018-0323-0"
+      },
+      "clinical_use": false
+    }
+  ]
+}

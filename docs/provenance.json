@@ -1,0 +1,37 @@
+{
+  "snapshot": "BioCancer.ai V4, 2026-12-29; verified deployed source after Search Console verification, 2026-12-30",
+  "source_public_urls": [
+    "https://www.biocancer.ai/app.js",
+    "https://www.biocancer.ai/developers/",
+    "https://www.biocancer.ai/fr/developers/",
+    "https://www.biocancer.ai/ar/developers/",
+    "https://www.biocancer.ai/journal/",
+    "https://www.biocancer.ai/labs/"
+  ],
+  "modules": {
+    "src/investigate.js": {
+      "source": "Public BioCancer.ai V4 app.js, exact module from source checkout",
+      "sha256": "a04b46c88204b24394c403daedae7d60508989ae0d926b9447e35855eb27ad66"
+    },
+    "src/report.js": {
+      "source": "Public BioCancer.ai V4 app.js, exact module from source checkout",
+      "sha256": "c6064102ad29317a060cf9d4f65be82c73675fdea979289a4a7b65aada1ffb8c"
+    },
+    "src/research-models.js": {
+      "source": "Public BioCancer.ai V4 app.js models module; commercial quote function and export removed, research functions unchanged",
+      "sha256": "80e28c8e796fc322a6494eedc1c5048a2f36be892b7bbc9450090814bc0003cd"
+    },
+    "data/scenarios.json": {
+      "source": "data-scenarios in the live-deployed V4 developer HTML, four cases per language, extracted as JSON"
+    },
+    "data/publications.json": {
+      "source": "Public site publication titles, citation labels/links, canonical article and PDF paths from V4 source and generated HTML; no full documents or corpus"
+    }
+  },
+  "exclusions": [
+    "No private Site source archive, hosting metadata or verification tokens",
+    "No commercial pricing calculator",
+    "No investor, partner or team records, no patient records, no original images or PDF binaries",
+    "No proprietary data corpus, trained models, live API or quantum hardware"
+  ]
+}

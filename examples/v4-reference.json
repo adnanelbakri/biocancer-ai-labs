@@ -1,0 +1,5298 @@
+{
+  "notice": "Synthetic educational research demonstration. No patient data, live model, clinical use or quantum hardware.",
+  "website": "https://www.biocancer.ai/developers/",
+  "mix": 80,
+  "target": 50,
+  "cases": {
+    "en": [
+      {
+        "case": "barrett",
+        "run": "BC-1-80-50",
+        "version": "4.0",
+        "locale": "en",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "Bowhead whale",
+          "organism_latin": "Balaena mysticetus",
+          "observations": "A bowhead whale can live for over 200 years. Its genome drew attention to DNA repair genes [1]. In laboratory comparisons, bowhead fibroblasts repaired breaks across both DNA strands more accurately. A protein abundant in these whales, CIRBP, enhanced two repair pathways in cultured human cells [2].",
+          "limits": "The human evidence here comes from cultured cells. A benefit for patients has yet to be demonstrated.",
+          "primary_sources": [
+            {
+              "cite": "Keane M et al. Cell Reports. 2015;10:112–122.",
+              "url": "https://doi.org/10.1016/j.celrep.2014.12.008"
+            },
+            {
+              "cite": "Firsanov D et al. Nature. 2025;648:717–725.",
+              "url": "https://doi.org/10.1038/s41586-025-09694-5"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "DNA repair",
+          "analogy": "Human precancerous lesions with similar initial damage might follow different paths if some accumulate fewer new errors as cells divide.",
+          "alternative": "A slower cell division rate could explain fewer new errors. If the association vanishes after accounting for proliferation, repair accuracy becomes a weaker explanation.",
+          "question": "In archived samples with similar proliferation rates, do stable lesions accumulate fewer new DNA rearrangements per year than progressing lesions?",
+          "context_reference": {
+            "cite": "Paulson TG et al. Somatic whole genome dynamics of precancer in Barrett’s esophagus reveals features associated with disease progression. Nature Communications (2022).",
+            "url": "https://doi.org/10.1038/s41467-022-29767-7"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "Fewer new DNA rearrangements",
+          "B": "More new rearrangements",
+          "Z": "Baseline proliferation",
+          "Y": "Progression on later review",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 8,
+              "observed_rate": 0.04,
+              "forecast": 0.06,
+              "wilson_95": [
+                0.0204056,
+                0.0769321
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 192,
+              "observed_rate": 0.24,
+              "forecast": 0.21,
+              "wilson_95": [
+                0.2116924,
+                0.2707926
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 64,
+              "observed_rate": 0.08,
+              "forecast": 0.08,
+              "wilson_95": [
+                0.0631457,
+                0.1008686
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 60,
+              "observed_rate": 0.3,
+              "forecast": 0.28,
+              "wilson_95": [
+                0.2407474,
+                0.3667907
+              ]
+            }
+          ],
+          "raw_A": 0.2,
+          "raw_B": 0.124,
+          "raw_delta": 0.076,
+          "std_A": 0.14,
+          "std_B": 0.19,
+          "std_delta": -0.05,
+          "std_ratio": 0.7368421,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 61.9047619,
+          "analytic_zero_high_pct_B": 38.0952381,
+          "distance_to_zero_pp": 18.0952381,
+          "crude_change_per_10pp_in_A_pp": 4.2,
+          "current_minus_standardized_pp": 12.6,
+          "low_level_gap_pp": -4,
+          "high_level_gap_pp": -6,
+          "target_zero_high_pct": null,
+          "target_sensitive": false,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts agree in sign. A different target mix changes the size but not the sign of the standardized contrast.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              8.5,
+              192.5
+            ],
+            [
+              192.5,
+              608.5
+            ],
+            [
+              64.5,
+              736.5
+            ],
+            [
+              60.5,
+              140.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 12521,
+          "draws": 4096,
+          "median": -0.0491815,
+          "equal_tail_95": [
+            -0.0878463,
+            -0.0107852
+          ],
+          "fraction_delta_below_zero": 0.9938965,
+          "mc_standard_error": 0.001217,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              8,
+              16,
+              56,
+              167,
+              332,
+              617,
+              776,
+              790,
+              678,
+              391,
+              170,
+              69,
+              18,
+              5,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 324,
+          "expected_events": 300,
+          "base_rate": 0.162,
+          "auc": 0.6804708,
+          "brier": 0.12768,
+          "constant_brier": 0.135756,
+          "log_loss_nats": 0.4113675,
+          "calibration_gap_mean": -0.012
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": -0.04
+            },
+            {
+              "mix": 25,
+              "delta": -0.045
+            },
+            {
+              "mix": 50,
+              "delta": -0.05
+            },
+            {
+              "mix": 75,
+              "delta": -0.055
+            },
+            {
+              "mix": 100,
+              "delta": -0.06
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.218
+            },
+            {
+              "mix": 30,
+              "raw": -0.134
+            },
+            {
+              "mix": 50,
+              "raw": -0.05
+            },
+            {
+              "mix": 70,
+              "raw": 0.034
+            },
+            {
+              "mix": 90,
+              "raw": 0.118
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.766994,
+            0.9020536
+          ],
+          "amplitudes": [
+            0.9136809,
+            0.4050278,
+            0.0136809,
+            -0.0308621
+          ],
+          "probabilities": [
+            0.8348128,
+            0.1640475,
+            0.0001872,
+            0.0009525
+          ],
+          "arm_one": 0.0011396,
+          "overlap": 0.9977207,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "2.04e-17"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "A slower cell division rate could explain fewer new errors. If the association vanishes after accounting for proliferation, repair accuracy becomes a weaker explanation.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      },
+      {
+        "case": "hpv",
+        "run": "BC-2-80-50",
+        "version": "4.0",
+        "locale": "en",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "Elephant",
+          "organism_latin": "Elephantidae",
+          "observations": "After irradiation in the laboratory, 14.64% of elephant lymphocytes underwent programmed cell death, compared with 7.17% in human controls [1]. A separate study found that DNA damage activates a pathway in elephant cells in which p53 switches on LIF6, promoting cell death [2].",
+          "limits": "These percentages describe a laboratory response in blood cells. They cannot estimate a person’s risk of cancer.",
+          "primary_sources": [
+            {
+              "cite": "Abegglen LM et al. JAMA. 2015;314:1850–1860.",
+              "url": "https://doi.org/10.1001/jama.2015.13134"
+            },
+            {
+              "cite": "Vazquez JM et al. Cell Reports. 2018;24:1765–1776.",
+              "url": "https://doi.org/10.1016/j.celrep.2018.07.042"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "Selective cell death",
+          "analogy": "In human precancerous tissue, selective removal of damaged cells at the edge of a clone might predict whether that clone will expand.",
+          "alternative": "Inflammation can also kill nearby cells. If damaged and intact cells die at similar rates, the case for selective removal weakens.",
+          "question": "In archived serial biopsies, do clones with more selective cell death at their margins expand less over time?",
+          "context_reference": {
+            "cite": "Rodríguez AC et al. Rapid clearance of human papillomavirus and implications for clinical focus on persistent infections. JNCI (2008).",
+            "url": "https://doi.org/10.1093/jnci/djn044"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "Selective loss of damaged cells",
+          "B": "No selective pattern",
+          "Z": "Initial inflammation",
+          "Y": "Extension of the cervical lesion",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 18,
+              "observed_rate": 0.09,
+              "forecast": 0.1,
+              "wilson_95": [
+                0.0576874,
+                0.1377657
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 224,
+              "observed_rate": 0.28,
+              "forecast": 0.26,
+              "wilson_95": [
+                0.2499945,
+                0.3121082
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 96,
+              "observed_rate": 0.12,
+              "forecast": 0.12,
+              "wilson_95": [
+                0.0992783,
+                0.1443537
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 64,
+              "observed_rate": 0.32,
+              "forecast": 0.3,
+              "wilson_95": [
+                0.2592653,
+                0.387519
+              ]
+            }
+          ],
+          "raw_A": 0.242,
+          "raw_B": 0.16,
+          "raw_delta": 0.082,
+          "std_A": 0.185,
+          "std_B": 0.22,
+          "std_delta": -0.035,
+          "std_ratio": 0.8409091,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 58.974359,
+          "analytic_zero_high_pct_B": 41.025641,
+          "distance_to_zero_pp": 21.025641,
+          "crude_change_per_10pp_in_A_pp": 3.9,
+          "current_minus_standardized_pp": 11.7,
+          "low_level_gap_pp": -3,
+          "high_level_gap_pp": -4,
+          "target_zero_high_pct": null,
+          "target_sensitive": false,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts agree in sign. A different target mix changes the size but not the sign of the standardized contrast.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              18.5,
+              182.5
+            ],
+            [
+              224.5,
+              576.5
+            ],
+            [
+              96.5,
+              704.5
+            ],
+            [
+              64.5,
+              136.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 12718,
+          "draws": 4096,
+          "median": -0.0346557,
+          "equal_tail_95": [
+            -0.0789965,
+            0.0065442
+          ],
+          "fraction_delta_below_zero": 0.9499512,
+          "mc_standard_error": 0.003407,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              3,
+              2,
+              21,
+              65,
+              143,
+              301,
+              488,
+              675,
+              721,
+              673,
+              501,
+              297,
+              133,
+              51,
+              15,
+              5,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 402,
+          "expected_events": 384,
+          "base_rate": 0.201,
+          "auc": 0.6441478,
+          "brier": 0.15304,
+          "constant_brier": 0.160599,
+          "log_loss_nats": 0.4774526,
+          "calibration_gap_mean": -0.009
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 3.5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": -0.03
+            },
+            {
+              "mix": 25,
+              "delta": -0.0325
+            },
+            {
+              "mix": 50,
+              "delta": -0.035
+            },
+            {
+              "mix": 75,
+              "delta": -0.0375
+            },
+            {
+              "mix": 100,
+              "delta": -0.04
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.191
+            },
+            {
+              "mix": 30,
+              "raw": -0.113
+            },
+            {
+              "mix": 50,
+              "raw": -0.035
+            },
+            {
+              "mix": 70,
+              "raw": 0.043
+            },
+            {
+              "mix": 90,
+              "raw": 0.121
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.8892431,
+            0.9764105
+          ],
+          "amplitudes": [
+            0.8929748,
+            0.4495789,
+            0.0097987,
+            -0.0194627
+          ],
+          "probabilities": [
+            0.797404,
+            0.2021212,
+            0.000096,
+            0.0003788
+          ],
+          "arm_one": 0.0004748,
+          "overlap": 0.9990504,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "1.51e-17"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "Inflammation can also kill nearby cells. If damaged and intact cells die at similar rates, the case for selective removal weakens.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      },
+      {
+        "case": "competition",
+        "run": "BC-3-80-50",
+        "version": "4.0",
+        "locale": "en",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "Naked mole-rat",
+          "organism_latin": "Heterocephalus glaber",
+          "observations": "Naked mole-rat fibroblasts secreted hyaluronan with over five times the molecular mass of the human or mouse samples studied [1]. In a separate study, mice expressing the rodent’s Has2 gene had more hyaluronan in several tissues and developed fewer cancers [2].",
+          "limits": "Routine staining cannot establish molecular mass. These animal studies provide no evidence that taking hyaluronan prevents cancer in humans.",
+          "primary_sources": [
+            {
+              "cite": "Tian X et al. Nature. 2013;499:346–349.",
+              "url": "https://doi.org/10.1038/nature12234"
+            },
+            {
+              "cite": "Zhang Z et al. Nature. 2023;621:196–205.",
+              "url": "https://doi.org/10.1038/s41586-023-06463-0"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "Extracellular matrix",
+          "analogy": "In human precancerous tissue, the size of hyaluronan molecules around a lesion might help explain why some boundaries remain sharply defined.",
+          "alternative": "Local inflammation may fragment hyaluronan and alter the lesion margin at the same time. Both findings could reflect a shared cause.",
+          "question": "In archived samples with molecular size measurements, do longer hyaluronan chains predict less boundary expansion at similar levels of inflammation?",
+          "context_reference": {
+            "cite": "Colom B et al. Mutant clones in normal epithelium outcompete and eliminate emerging tumours. Nature (2021).",
+            "url": "https://doi.org/10.1038/s41586-021-03965-7"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "Longer hyaluronan chains",
+          "B": "Shorter chains",
+          "Z": "Baseline inflammatory activity",
+          "Y": "Expansion beyond the original boundary",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 12,
+              "observed_rate": 0.06,
+              "forecast": 0.08,
+              "wilson_95": [
+                0.0346522,
+                0.1019317
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 240,
+              "observed_rate": 0.3,
+              "forecast": 0.29,
+              "wilson_95": [
+                0.2692623,
+                0.3326493
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 56,
+              "observed_rate": 0.07,
+              "forecast": 0.1,
+              "wilson_95": [
+                0.0542975,
+                0.0898124
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 64,
+              "observed_rate": 0.32,
+              "forecast": 0.27,
+              "wilson_95": [
+                0.2592653,
+                0.387519
+              ]
+            }
+          ],
+          "raw_A": 0.252,
+          "raw_B": 0.12,
+          "raw_delta": 0.132,
+          "std_A": 0.18,
+          "std_B": 0.195,
+          "std_delta": -0.015,
+          "std_ratio": 0.9230769,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 53.0612245,
+          "analytic_zero_high_pct_B": 46.9387755,
+          "distance_to_zero_pp": 26.9387755,
+          "crude_change_per_10pp_in_A_pp": 4.9,
+          "current_minus_standardized_pp": 14.7,
+          "low_level_gap_pp": -1,
+          "high_level_gap_pp": -2,
+          "target_zero_high_pct": null,
+          "target_sensitive": false,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts agree in sign. A different target mix changes the size but not the sign of the standardized contrast.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              12.5,
+              188.5
+            ],
+            [
+              240.5,
+              560.5
+            ],
+            [
+              56.5,
+              744.5
+            ],
+            [
+              64.5,
+              136.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 12915,
+          "draws": 4096,
+          "median": -0.0144328,
+          "equal_tail_95": [
+            -0.0558631,
+            0.0268061
+          ],
+          "fraction_delta_below_zero": 0.7612305,
+          "mc_standard_error": 0.0066614,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              1,
+              11,
+              44,
+              139,
+              263,
+              468,
+              646,
+              829,
+              715,
+              500,
+              268,
+              140,
+              52,
+              15,
+              2,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 372,
+          "expected_events": 382,
+          "base_rate": 0.186,
+          "auc": 0.693522,
+          "brier": 0.13813,
+          "constant_brier": 0.151404,
+          "log_loss_nats": 0.4343999,
+          "calibration_gap_mean": 0.005
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 1.5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": -0.01
+            },
+            {
+              "mix": 25,
+              "delta": -0.0125
+            },
+            {
+              "mix": 50,
+              "delta": -0.015
+            },
+            {
+              "mix": 75,
+              "delta": -0.0175
+            },
+            {
+              "mix": 100,
+              "delta": -0.02
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.211
+            },
+            {
+              "mix": 30,
+              "raw": -0.113
+            },
+            {
+              "mix": 50,
+              "raw": -0.015
+            },
+            {
+              "mix": 70,
+              "raw": 0.083
+            },
+            {
+              "mix": 90,
+              "raw": 0.181
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.8762981,
+            0.9147357
+          ],
+          "amplitudes": [
+            0.9013782,
+            0.4329261,
+            0.0041603,
+            -0.008662
+          ],
+          "probabilities": [
+            0.8124827,
+            0.187425,
+            0.0000173,
+            0.000075
+          ],
+          "arm_one": 0.0000923,
+          "overlap": 0.9998153,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "4.87e-18"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "Local inflammation may fragment hyaluronan and alter the lesion margin at the same time. Both findings could reflect a shared cause.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      },
+      {
+        "case": "airway",
+        "run": "BC-4-80-50",
+        "version": "4.0",
+        "locale": "en",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "Thale cress",
+          "organism_latin": "Arabidopsis thaliana",
+          "observations": "After acute DNA damage, normal roots recovered growth in about a week. Roots lacking functional SOG1 stopped growing [1]. A separate study showed how local accumulation of the plant hormone auxin and the regulator ERF115 enable neighboring cells to replenish lost vascular stem cells [2].",
+          "limits": "The analogy concerns how a tissue replaces lost cells. Plants and humans use different molecular signals.",
+          "primary_sources": [
+            {
+              "cite": "Johnson RA et al. Plant Physiology. 2018;176:1665–1675.",
+              "url": "https://doi.org/10.1104/pp.17.01274"
+            },
+            {
+              "cite": "Canher B et al. PNAS. 2020;117:16667–16677.",
+              "url": "https://doi.org/10.1073/pnas.2006620117"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "Tissue regeneration",
+          "analogy": "In human epithelia, neighboring cells might influence whether a damaged area regains its usual structure or becomes occupied by a precancerous clone.",
+          "alternative": "A smaller initial injury might explain both an orderly margin and better recovery. Compare lesions of similar initial size and severity.",
+          "question": "In archived serial biopsies, does an orderly margin predict restoration of normal tissue architecture at the next visit?",
+          "context_reference": {
+            "cite": "Teixeira VH et al. Deciphering the genomic, epigenomic, and transcriptomic landscapes of pre-invasive lung cancer lesions. Nat Med (2019), Extended Data Fig. 4.",
+            "url": "https://doi.org/10.1038/s41591-018-0323-0"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "Organized epithelial edge",
+          "B": "Disorganized edge",
+          "Z": "Initial extent of injury",
+          "Y": "Persistent disorganization at follow-up",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 14,
+              "observed_rate": 0.07,
+              "forecast": 0.05,
+              "wilson_95": [
+                0.0421522,
+                0.1140548
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 152,
+              "observed_rate": 0.19,
+              "forecast": 0.2,
+              "wilson_95": [
+                0.1643215,
+                0.2186414
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 48,
+              "observed_rate": 0.06,
+              "forecast": 0.06,
+              "wilson_95": [
+                0.0455513,
+                0.0786541
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 50,
+              "observed_rate": 0.25,
+              "forecast": 0.22,
+              "wilson_95": [
+                0.1950817,
+                0.314341
+              ]
+            }
+          ],
+          "raw_A": 0.166,
+          "raw_B": 0.098,
+          "raw_delta": 0.068,
+          "std_A": 0.13,
+          "std_B": 0.155,
+          "std_delta": -0.025,
+          "std_ratio": 0.8387097,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 58.0645161,
+          "analytic_zero_high_pct_B": 41.9354839,
+          "distance_to_zero_pp": 21.9354839,
+          "crude_change_per_10pp_in_A_pp": 3.1,
+          "current_minus_standardized_pp": 9.3,
+          "low_level_gap_pp": 1,
+          "high_level_gap_pp": -6,
+          "target_zero_high_pct": 14.2857143,
+          "target_sensitive": true,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts differ in sign. Changing the target mix may reverse even the standardized result.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              14.5,
+              186.5
+            ],
+            [
+              152.5,
+              648.5
+            ],
+            [
+              48.5,
+              752.5
+            ],
+            [
+              50.5,
+              150.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 13112,
+          "draws": 4096,
+          "median": -0.0249819,
+          "equal_tail_95": [
+            -0.0630537,
+            0.014534
+          ],
+          "fraction_delta_below_zero": 0.9006348,
+          "mc_standard_error": 0.0046742,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              9,
+              37,
+              95,
+              245,
+              486,
+              753,
+              816,
+              735,
+              512,
+              246,
+              107,
+              44,
+              9,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 264,
+          "expected_events": 262,
+          "base_rate": 0.132,
+          "auc": 0.6614649,
+          "brier": 0.10955,
+          "constant_brier": 0.114576,
+          "log_loss_nats": 0.367631,
+          "calibration_gap_mean": -0.001
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 2.5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": 0.01
+            },
+            {
+              "mix": 25,
+              "delta": -0.0075
+            },
+            {
+              "mix": 50,
+              "delta": -0.025
+            },
+            {
+              "mix": 75,
+              "delta": -0.0425
+            },
+            {
+              "mix": 100,
+              "delta": -0.06
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.149
+            },
+            {
+              "mix": 30,
+              "raw": -0.087
+            },
+            {
+              "mix": 50,
+              "raw": -0.025
+            },
+            {
+              "mix": 70,
+              "raw": 0.037
+            },
+            {
+              "mix": 90,
+              "raw": 0.099
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.737726,
+            0.8093073
+          ],
+          "amplitudes": [
+            0.9259884,
+            0.3771278,
+            0.0067495,
+            -0.0165726
+          ],
+          "probabilities": [
+            0.8574544,
+            0.1422253,
+            0.0000456,
+            0.0002747
+          ],
+          "arm_one": 0.0003202,
+          "overlap": 0.9993596,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "2.84e-17"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "A smaller initial injury might explain both an orderly margin and better recovery. Compare lesions of similar initial size and severity.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "case": "barrett",
+        "run": "BC-1-80-50",
+        "version": "4.0",
+        "locale": "fr",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "Baleine boréale",
+          "organism_latin": "Balaena mysticetus",
+          "observations": "La baleine boréale peut vivre plus de 200 ans. Son génome a attiré l’attention sur des gènes de réparation de l’ADN [1]. En laboratoire, ses fibroblastes réparaient plus fidèlement les cassures double brin. La protéine CIRBP, abondante chez elle, a renforcé deux voies de réparation dans des cellules humaines en culture [2].",
+          "limits": "Les observations chez l’humain concernent ici des cellules en culture. Le bénéfice clinique reste à démontrer.",
+          "primary_sources": [
+            {
+              "cite": "Keane M et al. Cell Reports. 2015;10:112–122.",
+              "url": "https://doi.org/10.1016/j.celrep.2014.12.008"
+            },
+            {
+              "cite": "Firsanov D et al. Nature. 2025;648:717–725.",
+              "url": "https://doi.org/10.1038/s41586-025-09694-5"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "Réparation de l’ADN",
+          "analogy": "À dommages initiaux comparables, certaines lésions précancéreuses humaines pourraient rester stables si les cellules accumulent moins d’erreurs au fil des divisions.",
+          "alternative": "Des divisions moins fréquentes pourraient expliquer ce résultat. Si l’écart disparaît à prolifération comparable, l’hypothèse d’une réparation plus fidèle perd de sa force.",
+          "question": "Dans les échantillons archivés, les lésions stables accumulent-elles moins de remaniements de l’ADN par an que celles qui progressent, à prolifération comparable ?",
+          "context_reference": {
+            "cite": "Paulson TG et al. Somatic whole genome dynamics of precancer in Barrett’s esophagus reveals features associated with disease progression. Nature Communications (2022).",
+            "url": "https://doi.org/10.1038/s41467-022-29767-7"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "Peu de nouveaux remaniements de l’ADN",
+          "B": "Nombreux nouveaux remaniements",
+          "Z": "Prolifération initiale",
+          "Y": "Progression au contrôle ultérieur",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 8,
+              "observed_rate": 0.04,
+              "forecast": 0.06,
+              "wilson_95": [
+                0.0204056,
+                0.0769321
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 192,
+              "observed_rate": 0.24,
+              "forecast": 0.21,
+              "wilson_95": [
+                0.2116924,
+                0.2707926
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 64,
+              "observed_rate": 0.08,
+              "forecast": 0.08,
+              "wilson_95": [
+                0.0631457,
+                0.1008686
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 60,
+              "observed_rate": 0.3,
+              "forecast": 0.28,
+              "wilson_95": [
+                0.2407474,
+                0.3667907
+              ]
+            }
+          ],
+          "raw_A": 0.2,
+          "raw_B": 0.124,
+          "raw_delta": 0.076,
+          "std_A": 0.14,
+          "std_B": 0.19,
+          "std_delta": -0.05,
+          "std_ratio": 0.7368421,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 61.9047619,
+          "analytic_zero_high_pct_B": 38.0952381,
+          "distance_to_zero_pp": 18.0952381,
+          "crude_change_per_10pp_in_A_pp": 4.2,
+          "current_minus_standardized_pp": 12.6,
+          "low_level_gap_pp": -4,
+          "high_level_gap_pp": -6,
+          "target_zero_high_pct": null,
+          "target_sensitive": false,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts agree in sign. A different target mix changes the size but not the sign of the standardized contrast.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              8.5,
+              192.5
+            ],
+            [
+              192.5,
+              608.5
+            ],
+            [
+              64.5,
+              736.5
+            ],
+            [
+              60.5,
+              140.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 12521,
+          "draws": 4096,
+          "median": -0.0491815,
+          "equal_tail_95": [
+            -0.0878463,
+            -0.0107852
+          ],
+          "fraction_delta_below_zero": 0.9938965,
+          "mc_standard_error": 0.001217,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              8,
+              16,
+              56,
+              167,
+              332,
+              617,
+              776,
+              790,
+              678,
+              391,
+              170,
+              69,
+              18,
+              5,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 324,
+          "expected_events": 300,
+          "base_rate": 0.162,
+          "auc": 0.6804708,
+          "brier": 0.12768,
+          "constant_brier": 0.135756,
+          "log_loss_nats": 0.4113675,
+          "calibration_gap_mean": -0.012
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": -0.04
+            },
+            {
+              "mix": 25,
+              "delta": -0.045
+            },
+            {
+              "mix": 50,
+              "delta": -0.05
+            },
+            {
+              "mix": 75,
+              "delta": -0.055
+            },
+            {
+              "mix": 100,
+              "delta": -0.06
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.218
+            },
+            {
+              "mix": 30,
+              "raw": -0.134
+            },
+            {
+              "mix": 50,
+              "raw": -0.05
+            },
+            {
+              "mix": 70,
+              "raw": 0.034
+            },
+            {
+              "mix": 90,
+              "raw": 0.118
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.766994,
+            0.9020536
+          ],
+          "amplitudes": [
+            0.9136809,
+            0.4050278,
+            0.0136809,
+            -0.0308621
+          ],
+          "probabilities": [
+            0.8348128,
+            0.1640475,
+            0.0001872,
+            0.0009525
+          ],
+          "arm_one": 0.0011396,
+          "overlap": 0.9977207,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "2.04e-17"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "Des divisions moins fréquentes pourraient expliquer ce résultat. Si l’écart disparaît à prolifération comparable, l’hypothèse d’une réparation plus fidèle perd de sa force.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      },
+      {
+        "case": "hpv",
+        "run": "BC-2-80-50",
+        "version": "4.0",
+        "locale": "fr",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "Éléphant",
+          "organism_latin": "Elephantidae",
+          "observations": "Après irradiation en laboratoire, 14,64 % des lymphocytes d’éléphants sont entrés en apoptose, contre 7,17 % chez les témoins humains [1]. Une autre étude a montré que, dans les cellules d’éléphants, la protéine p53 active le gène LIF6 en réponse aux lésions de l’ADN, favorisant la mort cellulaire [2].",
+          "limits": "Ces pourcentages décrivent la réaction de cellules sanguines en laboratoire. Ils ne mesurent pas le risque individuel de cancer.",
+          "primary_sources": [
+            {
+              "cite": "Abegglen LM et al. JAMA. 2015;314:1850–1860.",
+              "url": "https://doi.org/10.1001/jama.2015.13134"
+            },
+            {
+              "cite": "Vazquez JM et al. Cell Reports. 2018;24:1765–1776.",
+              "url": "https://doi.org/10.1016/j.celrep.2018.07.042"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "Mort cellulaire sélective",
+          "analogy": "Dans un tissu humain précancéreux, l’élimination sélective des cellules endommagées en bordure d’un clone pourrait annoncer une expansion plus lente de ce clone.",
+          "alternative": "L’inflammation peut aussi tuer les cellules voisines. Si les cellules intactes meurent aussi souvent que les cellules endommagées, l’hypothèse d’une élimination sélective s’affaiblit.",
+          "question": "Dans les biopsies successives archivées, les clones dont la bordure présente davantage de mort cellulaire sélective s’étendent-ils moins vite ?",
+          "context_reference": {
+            "cite": "Rodríguez AC et al. Rapid clearance of human papillomavirus and implications for clinical focus on persistent infections. JNCI (2008).",
+            "url": "https://doi.org/10.1093/jnci/djn044"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "Élimination sélective des cellules lésées",
+          "B": "Absence de sélection apparente",
+          "Z": "Inflammation initiale",
+          "Y": "Extension de la lésion du col",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 18,
+              "observed_rate": 0.09,
+              "forecast": 0.1,
+              "wilson_95": [
+                0.0576874,
+                0.1377657
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 224,
+              "observed_rate": 0.28,
+              "forecast": 0.26,
+              "wilson_95": [
+                0.2499945,
+                0.3121082
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 96,
+              "observed_rate": 0.12,
+              "forecast": 0.12,
+              "wilson_95": [
+                0.0992783,
+                0.1443537
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 64,
+              "observed_rate": 0.32,
+              "forecast": 0.3,
+              "wilson_95": [
+                0.2592653,
+                0.387519
+              ]
+            }
+          ],
+          "raw_A": 0.242,
+          "raw_B": 0.16,
+          "raw_delta": 0.082,
+          "std_A": 0.185,
+          "std_B": 0.22,
+          "std_delta": -0.035,
+          "std_ratio": 0.8409091,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 58.974359,
+          "analytic_zero_high_pct_B": 41.025641,
+          "distance_to_zero_pp": 21.025641,
+          "crude_change_per_10pp_in_A_pp": 3.9,
+          "current_minus_standardized_pp": 11.7,
+          "low_level_gap_pp": -3,
+          "high_level_gap_pp": -4,
+          "target_zero_high_pct": null,
+          "target_sensitive": false,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts agree in sign. A different target mix changes the size but not the sign of the standardized contrast.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              18.5,
+              182.5
+            ],
+            [
+              224.5,
+              576.5
+            ],
+            [
+              96.5,
+              704.5
+            ],
+            [
+              64.5,
+              136.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 12718,
+          "draws": 4096,
+          "median": -0.0346557,
+          "equal_tail_95": [
+            -0.0789965,
+            0.0065442
+          ],
+          "fraction_delta_below_zero": 0.9499512,
+          "mc_standard_error": 0.003407,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              3,
+              2,
+              21,
+              65,
+              143,
+              301,
+              488,
+              675,
+              721,
+              673,
+              501,
+              297,
+              133,
+              51,
+              15,
+              5,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 402,
+          "expected_events": 384,
+          "base_rate": 0.201,
+          "auc": 0.6441478,
+          "brier": 0.15304,
+          "constant_brier": 0.160599,
+          "log_loss_nats": 0.4774526,
+          "calibration_gap_mean": -0.009
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 3.5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": -0.03
+            },
+            {
+              "mix": 25,
+              "delta": -0.0325
+            },
+            {
+              "mix": 50,
+              "delta": -0.035
+            },
+            {
+              "mix": 75,
+              "delta": -0.0375
+            },
+            {
+              "mix": 100,
+              "delta": -0.04
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.191
+            },
+            {
+              "mix": 30,
+              "raw": -0.113
+            },
+            {
+              "mix": 50,
+              "raw": -0.035
+            },
+            {
+              "mix": 70,
+              "raw": 0.043
+            },
+            {
+              "mix": 90,
+              "raw": 0.121
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.8892431,
+            0.9764105
+          ],
+          "amplitudes": [
+            0.8929748,
+            0.4495789,
+            0.0097987,
+            -0.0194627
+          ],
+          "probabilities": [
+            0.797404,
+            0.2021212,
+            0.000096,
+            0.0003788
+          ],
+          "arm_one": 0.0004748,
+          "overlap": 0.9990504,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "1.51e-17"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "L’inflammation peut aussi tuer les cellules voisines. Si les cellules intactes meurent aussi souvent que les cellules endommagées, l’hypothèse d’une élimination sélective s’affaiblit.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      },
+      {
+        "case": "competition",
+        "run": "BC-3-80-50",
+        "version": "4.0",
+        "locale": "fr",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "Rat-taupe nu",
+          "organism_latin": "Heterocephalus glaber",
+          "observations": "Les fibroblastes du rat-taupe nu sécrétaient un hyaluronane dont la masse moléculaire dépassait cinq fois celle mesurée dans les échantillons humains ou murins étudiés [1]. Dans une autre étude, les souris exprimant le gène Has2 du rat-taupe nu avaient davantage d’hyaluronane dans plusieurs tissus et développaient moins de cancers [2].",
+          "limits": "Une coloration standard ne mesure pas la masse moléculaire. Ces travaux ne démontrent aucun effet préventif d’une prise d’hyaluronane chez l’humain.",
+          "primary_sources": [
+            {
+              "cite": "Tian X et al. Nature. 2013;499:346–349.",
+              "url": "https://doi.org/10.1038/nature12234"
+            },
+            {
+              "cite": "Zhang Z et al. Nature. 2023;621:196–205.",
+              "url": "https://doi.org/10.1038/s41586-023-06463-0"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "Matrice extracellulaire",
+          "analogy": "Chez l’humain, la taille des molécules d’hyaluronane autour d’une lésion précancéreuse pourrait expliquer pourquoi certaines lésions conservent des contours bien délimités.",
+          "alternative": "L’inflammation locale pourrait à la fois fragmenter l’hyaluronane et modifier les contours de la lésion. Les deux observations auraient alors une cause commune.",
+          "question": "Dans les archives renseignant la taille des molécules, des chaînes plus longues annoncent-elles une moindre extension de la lésion à inflammation comparable ?",
+          "context_reference": {
+            "cite": "Colom B et al. Mutant clones in normal epithelium outcompete and eliminate emerging tumours. Nature (2021).",
+            "url": "https://doi.org/10.1038/s41586-021-03965-7"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "Chaînes d’hyaluronane plus longues",
+          "B": "Chaînes plus courtes",
+          "Z": "Activité inflammatoire initiale",
+          "Y": "Extension au-delà du contour initial",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 12,
+              "observed_rate": 0.06,
+              "forecast": 0.08,
+              "wilson_95": [
+                0.0346522,
+                0.1019317
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 240,
+              "observed_rate": 0.3,
+              "forecast": 0.29,
+              "wilson_95": [
+                0.2692623,
+                0.3326493
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 56,
+              "observed_rate": 0.07,
+              "forecast": 0.1,
+              "wilson_95": [
+                0.0542975,
+                0.0898124
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 64,
+              "observed_rate": 0.32,
+              "forecast": 0.27,
+              "wilson_95": [
+                0.2592653,
+                0.387519
+              ]
+            }
+          ],
+          "raw_A": 0.252,
+          "raw_B": 0.12,
+          "raw_delta": 0.132,
+          "std_A": 0.18,
+          "std_B": 0.195,
+          "std_delta": -0.015,
+          "std_ratio": 0.9230769,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 53.0612245,
+          "analytic_zero_high_pct_B": 46.9387755,
+          "distance_to_zero_pp": 26.9387755,
+          "crude_change_per_10pp_in_A_pp": 4.9,
+          "current_minus_standardized_pp": 14.7,
+          "low_level_gap_pp": -1,
+          "high_level_gap_pp": -2,
+          "target_zero_high_pct": null,
+          "target_sensitive": false,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts agree in sign. A different target mix changes the size but not the sign of the standardized contrast.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              12.5,
+              188.5
+            ],
+            [
+              240.5,
+              560.5
+            ],
+            [
+              56.5,
+              744.5
+            ],
+            [
+              64.5,
+              136.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 12915,
+          "draws": 4096,
+          "median": -0.0144328,
+          "equal_tail_95": [
+            -0.0558631,
+            0.0268061
+          ],
+          "fraction_delta_below_zero": 0.7612305,
+          "mc_standard_error": 0.0066614,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              1,
+              11,
+              44,
+              139,
+              263,
+              468,
+              646,
+              829,
+              715,
+              500,
+              268,
+              140,
+              52,
+              15,
+              2,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 372,
+          "expected_events": 382,
+          "base_rate": 0.186,
+          "auc": 0.693522,
+          "brier": 0.13813,
+          "constant_brier": 0.151404,
+          "log_loss_nats": 0.4343999,
+          "calibration_gap_mean": 0.005
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 1.5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": -0.01
+            },
+            {
+              "mix": 25,
+              "delta": -0.0125
+            },
+            {
+              "mix": 50,
+              "delta": -0.015
+            },
+            {
+              "mix": 75,
+              "delta": -0.0175
+            },
+            {
+              "mix": 100,
+              "delta": -0.02
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.211
+            },
+            {
+              "mix": 30,
+              "raw": -0.113
+            },
+            {
+              "mix": 50,
+              "raw": -0.015
+            },
+            {
+              "mix": 70,
+              "raw": 0.083
+            },
+            {
+              "mix": 90,
+              "raw": 0.181
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.8762981,
+            0.9147357
+          ],
+          "amplitudes": [
+            0.9013782,
+            0.4329261,
+            0.0041603,
+            -0.008662
+          ],
+          "probabilities": [
+            0.8124827,
+            0.187425,
+            0.0000173,
+            0.000075
+          ],
+          "arm_one": 0.0000923,
+          "overlap": 0.9998153,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "4.87e-18"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "L’inflammation locale pourrait à la fois fragmenter l’hyaluronane et modifier les contours de la lésion. Les deux observations auraient alors une cause commune.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      },
+      {
+        "case": "airway",
+        "run": "BC-4-80-50",
+        "version": "4.0",
+        "locale": "fr",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "Arabette des dames",
+          "organism_latin": "Arabidopsis thaliana",
+          "observations": "Après des dommages aigus à l’ADN, la croissance des racines normales s’est rétablie en une semaine environ. Les racines privées de SOG1 fonctionnel ont cessé de pousser [1]. Une autre étude montre comment l’accumulation locale d’auxine et le régulateur ERF115 permettent aux cellules voisines de remplacer les cellules souches vasculaires perdues [2].",
+          "limits": "L’analogie porte sur le remplacement des cellules perdues. Les signaux moléculaires diffèrent entre les plantes et l’humain.",
+          "primary_sources": [
+            {
+              "cite": "Johnson RA et al. Plant Physiology. 2018;176:1665–1675.",
+              "url": "https://doi.org/10.1104/pp.17.01274"
+            },
+            {
+              "cite": "Canher B et al. PNAS. 2020;117:16667–16677.",
+              "url": "https://doi.org/10.1073/pnas.2006620117"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "Régénération tissulaire",
+          "analogy": "Dans un épithélium humain lésé, les cellules voisines pourraient influencer le retour à l’architecture habituelle ou l’occupation de la zone par un clone précancéreux.",
+          "alternative": "Une atteinte initiale moins étendue pourrait expliquer à la fois des bords organisés et une meilleure récupération. Comparons des lésions de taille et de gravité initiales similaires.",
+          "question": "Dans les biopsies successives archivées, une bordure bien organisée annonce-t-elle un retour à l’architecture normale du tissu lors du contrôle suivant ?",
+          "context_reference": {
+            "cite": "Teixeira VH et al. Deciphering the genomic, epigenomic, and transcriptomic landscapes of pre-invasive lung cancer lesions. Nat Med (2019), Extended Data Fig. 4.",
+            "url": "https://doi.org/10.1038/s41591-018-0323-0"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "Bordure épithéliale organisée",
+          "B": "Bordure désorganisée",
+          "Z": "Étendue initiale de la lésion",
+          "Y": "Désorganisation persistante au contrôle",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 14,
+              "observed_rate": 0.07,
+              "forecast": 0.05,
+              "wilson_95": [
+                0.0421522,
+                0.1140548
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 152,
+              "observed_rate": 0.19,
+              "forecast": 0.2,
+              "wilson_95": [
+                0.1643215,
+                0.2186414
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 48,
+              "observed_rate": 0.06,
+              "forecast": 0.06,
+              "wilson_95": [
+                0.0455513,
+                0.0786541
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 50,
+              "observed_rate": 0.25,
+              "forecast": 0.22,
+              "wilson_95": [
+                0.1950817,
+                0.314341
+              ]
+            }
+          ],
+          "raw_A": 0.166,
+          "raw_B": 0.098,
+          "raw_delta": 0.068,
+          "std_A": 0.13,
+          "std_B": 0.155,
+          "std_delta": -0.025,
+          "std_ratio": 0.8387097,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 58.0645161,
+          "analytic_zero_high_pct_B": 41.9354839,
+          "distance_to_zero_pp": 21.9354839,
+          "crude_change_per_10pp_in_A_pp": 3.1,
+          "current_minus_standardized_pp": 9.3,
+          "low_level_gap_pp": 1,
+          "high_level_gap_pp": -6,
+          "target_zero_high_pct": 14.2857143,
+          "target_sensitive": true,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts differ in sign. Changing the target mix may reverse even the standardized result.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              14.5,
+              186.5
+            ],
+            [
+              152.5,
+              648.5
+            ],
+            [
+              48.5,
+              752.5
+            ],
+            [
+              50.5,
+              150.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 13112,
+          "draws": 4096,
+          "median": -0.0249819,
+          "equal_tail_95": [
+            -0.0630537,
+            0.014534
+          ],
+          "fraction_delta_below_zero": 0.9006348,
+          "mc_standard_error": 0.0046742,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              9,
+              37,
+              95,
+              245,
+              486,
+              753,
+              816,
+              735,
+              512,
+              246,
+              107,
+              44,
+              9,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 264,
+          "expected_events": 262,
+          "base_rate": 0.132,
+          "auc": 0.6614649,
+          "brier": 0.10955,
+          "constant_brier": 0.114576,
+          "log_loss_nats": 0.367631,
+          "calibration_gap_mean": -0.001
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 2.5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": 0.01
+            },
+            {
+              "mix": 25,
+              "delta": -0.0075
+            },
+            {
+              "mix": 50,
+              "delta": -0.025
+            },
+            {
+              "mix": 75,
+              "delta": -0.0425
+            },
+            {
+              "mix": 100,
+              "delta": -0.06
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.149
+            },
+            {
+              "mix": 30,
+              "raw": -0.087
+            },
+            {
+              "mix": 50,
+              "raw": -0.025
+            },
+            {
+              "mix": 70,
+              "raw": 0.037
+            },
+            {
+              "mix": 90,
+              "raw": 0.099
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.737726,
+            0.8093073
+          ],
+          "amplitudes": [
+            0.9259884,
+            0.3771278,
+            0.0067495,
+            -0.0165726
+          ],
+          "probabilities": [
+            0.8574544,
+            0.1422253,
+            0.0000456,
+            0.0002747
+          ],
+          "arm_one": 0.0003202,
+          "overlap": 0.9993596,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "2.84e-17"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "Une atteinte initiale moins étendue pourrait expliquer à la fois des bords organisés et une meilleure récupération. Comparons des lésions de taille et de gravité initiales similaires.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      }
+    ],
+    "ar": [
+      {
+        "case": "barrett",
+        "run": "BC-1-80-50",
+        "version": "4.0",
+        "locale": "ar",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "الحوت مقوّس الرأس",
+          "organism_latin": "Balaena mysticetus",
+          "observations": "قد يعيش هذا الحوت أكثر من 200 عام. ولفت تحليل جينومه الانتباه إلى جينات إصلاح الحمض النووي [1]. في المختبر، أصلحت خلاياه الليفية كسور شريطي الحمض النووي بدقة أعلى. وعزّز البروتين CIRBP المتوافر لديه بكثرة مسارين للإصلاح في خلايا بشرية مستزرعة [2].",
+          "limits": "تقتصر الأدلة البشرية هنا على خلايا مستزرعة. ولا يزال إثبات أي فائدة للمرضى يتطلّب دراسات سريرية.",
+          "primary_sources": [
+            {
+              "cite": "Keane M et al. Cell Reports. 2015;10:112–122.",
+              "url": "https://doi.org/10.1016/j.celrep.2014.12.008"
+            },
+            {
+              "cite": "Firsanov D et al. Nature. 2025;648:717–725.",
+              "url": "https://doi.org/10.1038/s41586-025-09694-5"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "إصلاح الحمض النووي",
+          "analogy": "عند تقارب حجم الضرر الأولي، قد تبقى بعض الآفات البشرية السابقة للتسرطن مستقرّة إذا تراكمت في خلاياها أخطاء أقل مع توالي الانقسامات.",
+          "alternative": "قد يرجع انخفاض عدد الأخطاء إلى بطء انقسام الخلايا. إذا زال الفارق عند مقارنة أنسجة تتكاثر خلاياها بالسرعة نفسها، يضعف تفسير دقّة الإصلاح.",
+          "question": "في العيّنات المحفوظة المتقاربة في معدّل التكاثر، هل يقلّ عدد التغيّرات البنيوية الجديدة في الحمض النووي سنويًا في الآفات المستقرّة مقارنةً بالمتقدّمة؟",
+          "context_reference": {
+            "cite": "Paulson TG et al. Somatic whole genome dynamics of precancer in Barrett’s esophagus reveals features associated with disease progression. Nature Communications (2022).",
+            "url": "https://doi.org/10.1038/s41467-022-29767-7"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "إعادة ترتيب أقل للحمض النووي",
+          "B": "إعادة ترتيب أكثر",
+          "Z": "تكاثر الخلايا في البداية",
+          "Y": "تقدّم الآفة في المتابعة اللاحقة",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 8,
+              "observed_rate": 0.04,
+              "forecast": 0.06,
+              "wilson_95": [
+                0.0204056,
+                0.0769321
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 192,
+              "observed_rate": 0.24,
+              "forecast": 0.21,
+              "wilson_95": [
+                0.2116924,
+                0.2707926
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 64,
+              "observed_rate": 0.08,
+              "forecast": 0.08,
+              "wilson_95": [
+                0.0631457,
+                0.1008686
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 60,
+              "observed_rate": 0.3,
+              "forecast": 0.28,
+              "wilson_95": [
+                0.2407474,
+                0.3667907
+              ]
+            }
+          ],
+          "raw_A": 0.2,
+          "raw_B": 0.124,
+          "raw_delta": 0.076,
+          "std_A": 0.14,
+          "std_B": 0.19,
+          "std_delta": -0.05,
+          "std_ratio": 0.7368421,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 61.9047619,
+          "analytic_zero_high_pct_B": 38.0952381,
+          "distance_to_zero_pp": 18.0952381,
+          "crude_change_per_10pp_in_A_pp": 4.2,
+          "current_minus_standardized_pp": 12.6,
+          "low_level_gap_pp": -4,
+          "high_level_gap_pp": -6,
+          "target_zero_high_pct": null,
+          "target_sensitive": false,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts agree in sign. A different target mix changes the size but not the sign of the standardized contrast.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              8.5,
+              192.5
+            ],
+            [
+              192.5,
+              608.5
+            ],
+            [
+              64.5,
+              736.5
+            ],
+            [
+              60.5,
+              140.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 12521,
+          "draws": 4096,
+          "median": -0.0491815,
+          "equal_tail_95": [
+            -0.0878463,
+            -0.0107852
+          ],
+          "fraction_delta_below_zero": 0.9938965,
+          "mc_standard_error": 0.001217,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              8,
+              16,
+              56,
+              167,
+              332,
+              617,
+              776,
+              790,
+              678,
+              391,
+              170,
+              69,
+              18,
+              5,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 324,
+          "expected_events": 300,
+          "base_rate": 0.162,
+          "auc": 0.6804708,
+          "brier": 0.12768,
+          "constant_brier": 0.135756,
+          "log_loss_nats": 0.4113675,
+          "calibration_gap_mean": -0.012
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": -0.04
+            },
+            {
+              "mix": 25,
+              "delta": -0.045
+            },
+            {
+              "mix": 50,
+              "delta": -0.05
+            },
+            {
+              "mix": 75,
+              "delta": -0.055
+            },
+            {
+              "mix": 100,
+              "delta": -0.06
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.218
+            },
+            {
+              "mix": 30,
+              "raw": -0.134
+            },
+            {
+              "mix": 50,
+              "raw": -0.05
+            },
+            {
+              "mix": 70,
+              "raw": 0.034
+            },
+            {
+              "mix": 90,
+              "raw": 0.118
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.766994,
+            0.9020536
+          ],
+          "amplitudes": [
+            0.9136809,
+            0.4050278,
+            0.0136809,
+            -0.0308621
+          ],
+          "probabilities": [
+            0.8348128,
+            0.1640475,
+            0.0001872,
+            0.0009525
+          ],
+          "arm_one": 0.0011396,
+          "overlap": 0.9977207,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "2.04e-17"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "قد يرجع انخفاض عدد الأخطاء إلى بطء انقسام الخلايا. إذا زال الفارق عند مقارنة أنسجة تتكاثر خلاياها بالسرعة نفسها، يضعف تفسير دقّة الإصلاح.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      },
+      {
+        "case": "hpv",
+        "run": "BC-2-80-50",
+        "version": "4.0",
+        "locale": "ar",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "الفيل",
+          "organism_latin": "Elephantidae",
+          "observations": "بعد التعرّض للإشعاع في المختبر، خضعت 14.64% من الخلايا اللمفاوية للفيلة للموت المبرمج، مقابل 7.17% لدى البشر في المجموعة الضابطة [1]. وبيّنت دراسة أخرى أنّ تلف الحمض النووي في خلايا الفيلة يدفع البروتين p53 إلى تنشيط الجين LIF6، ما يعزّز موت الخلية [2].",
+          "limits": "تصف النسب استجابة خلايا الدم في المختبر. ولا يمكن استخدامها لتقدير احتمال إصابة شخص بالسرطان.",
+          "primary_sources": [
+            {
+              "cite": "Abegglen LM et al. JAMA. 2015;314:1850–1860.",
+              "url": "https://doi.org/10.1001/jama.2015.13134"
+            },
+            {
+              "cite": "Vazquez JM et al. Cell Reports. 2018;24:1765–1776.",
+              "url": "https://doi.org/10.1016/j.celrep.2018.07.042"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "الموت الخلوي الانتقائي",
+          "analogy": "في الأنسجة البشرية التي تظهر فيها تغيّرات سابقة للتسرطن، قد يشير التخلّص الانتقائي من الخلايا المتضررة على أطراف نسيلة خلوية إلى تباطؤ توسّعها.",
+          "alternative": "قد يقتل الالتهاب الخلايا المجاورة أيضًا. وإذا تساوت معدّلات الموت بين الخلايا السليمة والمتضررة، يضعف احتمال وجود آلية انتقائية.",
+          "question": "في الخزعات المتعاقبة المحفوظة، هل تتوسّع النسائل ببطء أكبر حين يزداد الموت الانتقائي للخلايا المتضررة على أطرافها؟",
+          "context_reference": {
+            "cite": "Rodríguez AC et al. Rapid clearance of human papillomavirus and implications for clinical focus on persistent infections. JNCI (2008).",
+            "url": "https://doi.org/10.1093/jnci/djn044"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "زوال انتقائي للخلايا المتضررة",
+          "B": "غياب النمط الانتقائي",
+          "Z": "الالتهاب في البداية",
+          "Y": "اتساع آفة عنق الرحم",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 18,
+              "observed_rate": 0.09,
+              "forecast": 0.1,
+              "wilson_95": [
+                0.0576874,
+                0.1377657
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 224,
+              "observed_rate": 0.28,
+              "forecast": 0.26,
+              "wilson_95": [
+                0.2499945,
+                0.3121082
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 96,
+              "observed_rate": 0.12,
+              "forecast": 0.12,
+              "wilson_95": [
+                0.0992783,
+                0.1443537
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 64,
+              "observed_rate": 0.32,
+              "forecast": 0.3,
+              "wilson_95": [
+                0.2592653,
+                0.387519
+              ]
+            }
+          ],
+          "raw_A": 0.242,
+          "raw_B": 0.16,
+          "raw_delta": 0.082,
+          "std_A": 0.185,
+          "std_B": 0.22,
+          "std_delta": -0.035,
+          "std_ratio": 0.8409091,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 58.974359,
+          "analytic_zero_high_pct_B": 41.025641,
+          "distance_to_zero_pp": 21.025641,
+          "crude_change_per_10pp_in_A_pp": 3.9,
+          "current_minus_standardized_pp": 11.7,
+          "low_level_gap_pp": -3,
+          "high_level_gap_pp": -4,
+          "target_zero_high_pct": null,
+          "target_sensitive": false,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts agree in sign. A different target mix changes the size but not the sign of the standardized contrast.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              18.5,
+              182.5
+            ],
+            [
+              224.5,
+              576.5
+            ],
+            [
+              96.5,
+              704.5
+            ],
+            [
+              64.5,
+              136.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 12718,
+          "draws": 4096,
+          "median": -0.0346557,
+          "equal_tail_95": [
+            -0.0789965,
+            0.0065442
+          ],
+          "fraction_delta_below_zero": 0.9499512,
+          "mc_standard_error": 0.003407,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              3,
+              2,
+              21,
+              65,
+              143,
+              301,
+              488,
+              675,
+              721,
+              673,
+              501,
+              297,
+              133,
+              51,
+              15,
+              5,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 402,
+          "expected_events": 384,
+          "base_rate": 0.201,
+          "auc": 0.6441478,
+          "brier": 0.15304,
+          "constant_brier": 0.160599,
+          "log_loss_nats": 0.4774526,
+          "calibration_gap_mean": -0.009
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 3.5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": -0.03
+            },
+            {
+              "mix": 25,
+              "delta": -0.0325
+            },
+            {
+              "mix": 50,
+              "delta": -0.035
+            },
+            {
+              "mix": 75,
+              "delta": -0.0375
+            },
+            {
+              "mix": 100,
+              "delta": -0.04
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.191
+            },
+            {
+              "mix": 30,
+              "raw": -0.113
+            },
+            {
+              "mix": 50,
+              "raw": -0.035
+            },
+            {
+              "mix": 70,
+              "raw": 0.043
+            },
+            {
+              "mix": 90,
+              "raw": 0.121
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.8892431,
+            0.9764105
+          ],
+          "amplitudes": [
+            0.8929748,
+            0.4495789,
+            0.0097987,
+            -0.0194627
+          ],
+          "probabilities": [
+            0.797404,
+            0.2021212,
+            0.000096,
+            0.0003788
+          ],
+          "arm_one": 0.0004748,
+          "overlap": 0.9990504,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "1.51e-17"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "قد يقتل الالتهاب الخلايا المجاورة أيضًا. وإذا تساوت معدّلات الموت بين الخلايا السليمة والمتضررة، يضعف احتمال وجود آلية انتقائية.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      },
+      {
+        "case": "competition",
+        "run": "BC-3-80-50",
+        "version": "4.0",
+        "locale": "ar",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "فأر الخلد العاري",
+          "organism_latin": "Heterocephalus glaber",
+          "observations": "أفرزت الخلايا الليفية لفأر الخلد العاري هيالورونان تجاوزت كتلته الجزيئية خمسة أضعاف ما قاسه الباحثون في العيّنات البشرية أو الفأرية المدروسة [1]. وفي دراسة أخرى، ازدادت كميّة الهيالورونان في عدّة أنسجة لدى فئران تُعبّر عن جين Has2 المأخوذ من فأر الخلد العاري، وقلّت إصابتها بالسرطان [2].",
+          "limits": "لا يحدّد التلوين النسيجي المعتاد الكتلة الجزيئية. ولا تثبت هذه الدراسات الحيوانية أن تناول الهيالورونان يقي البشر من السرطان.",
+          "primary_sources": [
+            {
+              "cite": "Tian X et al. Nature. 2013;499:346–349.",
+              "url": "https://doi.org/10.1038/nature12234"
+            },
+            {
+              "cite": "Zhang Z et al. Nature. 2023;621:196–205.",
+              "url": "https://doi.org/10.1038/s41586-023-06463-0"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "المصفوفة خارج الخلية",
+          "analogy": "قد يساعد حجم جزيئات الهيالورونان المحيطة بالآفة البشرية السابقة للتسرطن في تفسير بقاء حدود بعض الآفات واضحة المعالم.",
+          "alternative": "قد يؤدّي الالتهاب الموضعي إلى تفكيك الهيالورونان وتغيير حدود الآفة في آن واحد. عندها قد يكون للظاهرتين سبب مشترك.",
+          "question": "في العيّنات المحفوظة الموثّقة بقياسات جزيئية، هل ترتبط السلاسل الأطول بتمدّد أقل للآفة عند تقارب شدّة الالتهاب؟",
+          "context_reference": {
+            "cite": "Colom B et al. Mutant clones in normal epithelium outcompete and eliminate emerging tumours. Nature (2021).",
+            "url": "https://doi.org/10.1038/s41586-021-03965-7"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "سلاسل هيالورونان أطول",
+          "B": "سلاسل أقصر",
+          "Z": "نشاط الالتهاب الأولي",
+          "Y": "امتداد خارج الحدود الأصلية",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 12,
+              "observed_rate": 0.06,
+              "forecast": 0.08,
+              "wilson_95": [
+                0.0346522,
+                0.1019317
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 240,
+              "observed_rate": 0.3,
+              "forecast": 0.29,
+              "wilson_95": [
+                0.2692623,
+                0.3326493
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 56,
+              "observed_rate": 0.07,
+              "forecast": 0.1,
+              "wilson_95": [
+                0.0542975,
+                0.0898124
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 64,
+              "observed_rate": 0.32,
+              "forecast": 0.27,
+              "wilson_95": [
+                0.2592653,
+                0.387519
+              ]
+            }
+          ],
+          "raw_A": 0.252,
+          "raw_B": 0.12,
+          "raw_delta": 0.132,
+          "std_A": 0.18,
+          "std_B": 0.195,
+          "std_delta": -0.015,
+          "std_ratio": 0.9230769,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 53.0612245,
+          "analytic_zero_high_pct_B": 46.9387755,
+          "distance_to_zero_pp": 26.9387755,
+          "crude_change_per_10pp_in_A_pp": 4.9,
+          "current_minus_standardized_pp": 14.7,
+          "low_level_gap_pp": -1,
+          "high_level_gap_pp": -2,
+          "target_zero_high_pct": null,
+          "target_sensitive": false,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts agree in sign. A different target mix changes the size but not the sign of the standardized contrast.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              12.5,
+              188.5
+            ],
+            [
+              240.5,
+              560.5
+            ],
+            [
+              56.5,
+              744.5
+            ],
+            [
+              64.5,
+              136.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 12915,
+          "draws": 4096,
+          "median": -0.0144328,
+          "equal_tail_95": [
+            -0.0558631,
+            0.0268061
+          ],
+          "fraction_delta_below_zero": 0.7612305,
+          "mc_standard_error": 0.0066614,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              1,
+              11,
+              44,
+              139,
+              263,
+              468,
+              646,
+              829,
+              715,
+              500,
+              268,
+              140,
+              52,
+              15,
+              2,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 372,
+          "expected_events": 382,
+          "base_rate": 0.186,
+          "auc": 0.693522,
+          "brier": 0.13813,
+          "constant_brier": 0.151404,
+          "log_loss_nats": 0.4343999,
+          "calibration_gap_mean": 0.005
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 1.5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": -0.01
+            },
+            {
+              "mix": 25,
+              "delta": -0.0125
+            },
+            {
+              "mix": 50,
+              "delta": -0.015
+            },
+            {
+              "mix": 75,
+              "delta": -0.0175
+            },
+            {
+              "mix": 100,
+              "delta": -0.02
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.211
+            },
+            {
+              "mix": 30,
+              "raw": -0.113
+            },
+            {
+              "mix": 50,
+              "raw": -0.015
+            },
+            {
+              "mix": 70,
+              "raw": 0.083
+            },
+            {
+              "mix": 90,
+              "raw": 0.181
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.8762981,
+            0.9147357
+          ],
+          "amplitudes": [
+            0.9013782,
+            0.4329261,
+            0.0041603,
+            -0.008662
+          ],
+          "probabilities": [
+            0.8124827,
+            0.187425,
+            0.0000173,
+            0.000075
+          ],
+          "arm_one": 0.0000923,
+          "overlap": 0.9998153,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "4.87e-18"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "قد يؤدّي الالتهاب الموضعي إلى تفكيك الهيالورونان وتغيير حدود الآفة في آن واحد. عندها قد يكون للظاهرتين سبب مشترك.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      },
+      {
+        "case": "airway",
+        "run": "BC-4-80-50",
+        "version": "4.0",
+        "locale": "ar",
+        "mode": "educational_simulation",
+        "clinical_use": false,
+        "inputs": {
+          "high_pct_A": 80,
+          "high_pct_B": 20,
+          "target_high_pct": 50,
+          "n_per_arm": 1000,
+          "provenance": "All counts and forecasts are invented. The papers do not supply parameter values."
+        },
+        "evidence": {
+          "organism": "رشاد أذن الفأر",
+          "organism_latin": "Arabidopsis thaliana",
+          "observations": "بعد تلف حاد في الحمض النووي، استعادت الجذور الطبيعية نموّها خلال أسبوع تقريبًا. وتوقّفت الجذور التي تعطّلت فيها وظيفة SOG1 عن النموّ [1]. وأظهرت دراسة أخرى كيف يتيح تراكم هرمون الأوكسين موضعيًا وعمل المنظّم ERF115 للخلايا المجاورة أن تعوّض الخلايا الجذعية الوعائية المفقودة [2].",
+          "limits": "تنحصر المقارنة في طريقة تعويض الخلايا المفقودة. وتختلف الإشارات الجزيئية بين النبات والإنسان.",
+          "primary_sources": [
+            {
+              "cite": "Johnson RA et al. Plant Physiology. 2018;176:1665–1675.",
+              "url": "https://doi.org/10.1104/pp.17.01274"
+            },
+            {
+              "cite": "Canher B et al. PNAS. 2020;117:16667–16677.",
+              "url": "https://doi.org/10.1073/pnas.2006620117"
+            }
+          ]
+        },
+        "biomimetic_llm": {
+          "mode": "Authored illustration of a retrieval-grounded LLM output. No live model call.",
+          "task": "Extract a function, propose a human analogy, search for disconfirming evidence.",
+          "function": "تجدّد الأنسجة",
+          "analogy": "في النسيج الظهاري البشري، قد تؤثّر الخلايا المجاورة في استعادة المنطقة المتضرّرة لبنيتها المعتادة أو في تمدّد نسيلة خلوية سابقة للتسرطن داخلها.",
+          "alternative": "قد تفسّر الإصابة الأولية المحدودة انتظام حواف الآفة وتحسّن التعافي معًا. لذا تجدر مقارنة آفات متشابهة في الحجم والشدّة عند البداية.",
+          "question": "في الخزعات المتعاقبة المحفوظة، هل يشير انتظام حواف الآفة إلى استعادة النسيج بنيته الطبيعية عند الفحص التالي؟",
+          "context_reference": {
+            "cite": "Teixeira VH et al. Deciphering the genomic, epigenomic, and transcriptomic landscapes of pre-invasive lung cancer lesions. Nat Med (2019), Extended Data Fig. 4.",
+            "url": "https://doi.org/10.1038/s41591-018-0323-0"
+          },
+          "review": "Expert review required before research use"
+        },
+        "causal_audit": {
+          "A": "حافة ظهارية منتظمة",
+          "B": "حافة غير منتظمة",
+          "Z": "نطاق الضرر الأولي",
+          "Y": "استمرار اضطراب البنية في المتابعة",
+          "graph": [
+            "Z -> A",
+            "Z -> Y",
+            "A -> Y ?"
+          ],
+          "estimand": "Standardized association, P(Y | A) minus P(Y | B) at a shared distribution of Z",
+          "common_weights": [
+            0.5,
+            0.5
+          ],
+          "formula": "sum_z w(z) * (p_Az - p_Bz)",
+          "causal_effect_identified": false,
+          "assumptions": [
+            "A well-defined intervention would be needed",
+            "Consistency, conditional exchangeability and positivity unverified",
+            "Independent records, no selection bias assumed in the toy model"
+          ],
+          "overlap_min_cell": 200
+        },
+        "contrasts": {
+          "cells": [
+            {
+              "signature": "A",
+              "stratum": "low",
+              "records": 200,
+              "events": 14,
+              "observed_rate": 0.07,
+              "forecast": 0.05,
+              "wilson_95": [
+                0.0421522,
+                0.1140548
+              ]
+            },
+            {
+              "signature": "A",
+              "stratum": "high",
+              "records": 800,
+              "events": 152,
+              "observed_rate": 0.19,
+              "forecast": 0.2,
+              "wilson_95": [
+                0.1643215,
+                0.2186414
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "low",
+              "records": 800,
+              "events": 48,
+              "observed_rate": 0.06,
+              "forecast": 0.06,
+              "wilson_95": [
+                0.0455513,
+                0.0786541
+              ]
+            },
+            {
+              "signature": "B",
+              "stratum": "high",
+              "records": 200,
+              "events": 50,
+              "observed_rate": 0.25,
+              "forecast": 0.22,
+              "wilson_95": [
+                0.1950817,
+                0.314341
+              ]
+            }
+          ],
+          "raw_A": 0.166,
+          "raw_B": 0.098,
+          "raw_delta": 0.068,
+          "std_A": 0.13,
+          "std_B": 0.155,
+          "std_delta": -0.025,
+          "std_ratio": 0.8387097,
+          "reversal": true
+        },
+        "mix_analysis": {
+          "change": "Vary the high stratum share t in A. The share in B is 1-t. The four stratum rates stay fixed.",
+          "formula": "crude(t) = (a_low - b_high) + t * (a_high - a_low + b_high - b_low)",
+          "analytic_zero_high_pct_A": 58.0645161,
+          "analytic_zero_high_pct_B": 41.9354839,
+          "distance_to_zero_pp": 21.9354839,
+          "crude_change_per_10pp_in_A_pp": 3.1,
+          "current_minus_standardized_pp": 9.3,
+          "low_level_gap_pp": 1,
+          "high_level_gap_pp": -6,
+          "target_zero_high_pct": 14.2857143,
+          "target_sensitive": true,
+          "current_target_pct": 50,
+          "interpretation": "The within-stratum contrasts differ in sign. Changing the target mix may reverse even the standardized result.",
+          "constraint": "Interpolation on synthetic rates. This breakpoint applies only to these two constructed mixtures."
+        },
+        "posterior": {
+          "prior": "Independent Beta(0.5, 0.5) per cell",
+          "likelihood": "Binomial",
+          "posterior_parameters": [
+            [
+              14.5,
+              186.5
+            ],
+            [
+              152.5,
+              648.5
+            ],
+            [
+              48.5,
+              752.5
+            ],
+            [
+              50.5,
+              150.5
+            ]
+          ],
+          "sampler": "Marsaglia-Tsang gamma ratio; LCG32, Box-Muller",
+          "seed": 13112,
+          "draws": 4096,
+          "median": -0.0249819,
+          "equal_tail_95": [
+            -0.0630537,
+            0.014534
+          ],
+          "fraction_delta_below_zero": 0.9006348,
+          "mc_standard_error": 0.0046742,
+          "precision_note": "A draw fraction of zero or one reflects finite simulation resolution. Exact certainty is not implied.",
+          "histogram": {
+            "edges_pp": [
+              "-inf",
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              "+inf"
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              9,
+              37,
+              95,
+              245,
+              486,
+              753,
+              816,
+              735,
+              512,
+              246,
+              107,
+              44,
+              9,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "prediction_audit": {
+          "method": "Preset probability per cell. Same constructed data, no training or holdout.",
+          "records": 2000,
+          "events": 264,
+          "expected_events": 262,
+          "base_rate": 0.132,
+          "auc": 0.6614649,
+          "brier": 0.10955,
+          "constant_brier": 0.114576,
+          "log_loss_nats": 0.367631,
+          "calibration_gap_mean": -0.001
+        },
+        "sensitivity": {
+          "absolute_additive_bias_to_null_pp": 2.5,
+          "by_target_high_pct": [
+            {
+              "mix": 0,
+              "delta": 0.01
+            },
+            {
+              "mix": 25,
+              "delta": -0.0075
+            },
+            {
+              "mix": 50,
+              "delta": -0.025
+            },
+            {
+              "mix": 75,
+              "delta": -0.0425
+            },
+            {
+              "mix": 100,
+              "delta": -0.06
+            }
+          ],
+          "by_A_high_pct": [
+            {
+              "mix": 10,
+              "raw": -0.149
+            },
+            {
+              "mix": 30,
+              "raw": -0.087
+            },
+            {
+              "mix": 50,
+              "raw": -0.025
+            },
+            {
+              "mix": 70,
+              "raw": 0.037
+            },
+            {
+              "mix": 90,
+              "raw": 0.099
+            }
+          ]
+        },
+        "quantum_demo": {
+          "backend": "Exact classical state-vector simulation, no QPU, no claimed advantage",
+          "purpose": "Illustrate overlap of two Bernoulli distributions only. Excluded from prediction and inference.",
+          "qubits": 2,
+          "basis": "arm,event |00>,|01>,|10>,|11>",
+          "operations": [
+            "H(arm)",
+            "RY(theta_A) on event if arm=0",
+            "RY(theta_B) on event if arm=1",
+            "H(arm)"
+          ],
+          "angles_rad": [
+            0.737726,
+            0.8093073
+          ],
+          "amplitudes": [
+            0.9259884,
+            0.3771278,
+            0.0067495,
+            -0.0165726
+          ],
+          "probabilities": [
+            0.8574544,
+            0.1422253,
+            0.0000456,
+            0.0002747
+          ],
+          "arm_one": 0.0003202,
+          "overlap": 0.9993596,
+          "norm": 1,
+          "classical_identity": "P(arm=1) = (1 - sum_y sqrt(P_A(y)*P_B(y))) / 2",
+          "identity_error": "2.84e-17"
+        },
+        "review": {
+          "flag": "SIGN_REVERSAL",
+          "stop_rule": "قد تفسّر الإصابة الأولية المحدودة انتظام حواف الآفة وتحسّن التعافي معًا. لذا تجدر مقارنة آفات متشابهة في الحجم والشدّة عند البداية.",
+          "action": "Inspect independent archival evidence before interpreting a human association."
+        },
+        "methods": [
+          {
+            "cite": "Standardization · Estimating causal effects from epidemiological data",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652882/"
+          },
+          {
+            "cite": "NIST · Wilson intervals for proportions",
+            "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+          },
+          {
+            "cite": "Brier loss · scikit-learn metric definition",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html"
+          },
+          {
+            "cite": "IBM Quantum · RY rotation matrix",
+            "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.circuit.library.RYGate"
+          }
+        ]
+      }
+    ]
+  },
+  "additional_models": {
+    "spatial_permutation": {
+      "observed": 26,
+      "expected": 7.294117647058823,
+      "range": [
+        3,
+        12
+      ],
+      "p": 0.002,
+      "k": 0,
+      "ratio": 3.564516129032258,
+      "control": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "controlScore": 4,
+      "grid": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        15,
+        16
+      ],
+      "seed": 73,
+      "n": 32,
+      "group": 50,
+      "runs": 499
+    },
+    "population_denominator": {
+      "tp": 80,
+      "fp": 297,
+      "fn": 20,
+      "tn": 9603,
+      "size": 10000,
+      "flag": 377,
+      "ppv": 21.220159151193634,
+      "npv": 99.79216460563234,
+      "positives": 100,
+      "se": 80,
+      "sp": 97,
+      "per1000": 10
+    },
+    "external_domain_shift": {
+      "pooled": {
+        "casesA": 800,
+        "casesB": 200,
+        "negA": 200,
+        "negB": 800,
+        "concordant": 640000,
+        "tied": 320000,
+        "auc": 0.8
+      },
+      "held": {
+        "casesA": 350,
+        "casesB": 650,
+        "negA": 650,
+        "negB": 350,
+        "concordant": 122500,
+        "tied": 455000,
+        "auc": 0.35
+      },
+      "local": 0.5,
+      "rate": 80,
+      "external": 35
+    }
+  }
+}
